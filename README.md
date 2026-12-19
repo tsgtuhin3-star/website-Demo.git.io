@@ -1,6 +1,6 @@
 # Tuhin Enterprise | E-Commerce Storefront
 
-A modern, responsive e-commerce storefront built using **HTML5, CSS3, and Vanilla JavaScript**. This project demonstrates essential e-commerce frontend functionality, including product browsing, filtering, shopping cart management, wishlist, profile preview, and a simulated checkout experience.
+A modern, responsive e-commerce storefront built using **HTML5, CSS3, and JavaScript**. This project demonstrates essential e-commerce frontend functionality, including product browsing, filtering, shopping cart management, wishlist, profile preview, and a simulated checkout experience.
 
 ## Live Demo
 
