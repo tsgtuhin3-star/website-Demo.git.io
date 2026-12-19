@@ -1,18 +1,117 @@
-# Tuhin Enterprise storefront demo
+# Tuhin Enterprise | E-Commerce Storefront
 
-A static storefront interface built with HTML, CSS, and browser JavaScript. It has no application server, database, admin API, or payment processing.
+A modern, responsive e-commerce storefront built using **HTML5, CSS3, and Vanilla JavaScript**. This project demonstrates essential e-commerce frontend functionality, including product browsing, filtering, shopping cart management, wishlist, profile preview, and a simulated checkout experience.
 
-## Open the storefront
+## Live Demo
 
-Open `index.html` in a browser or publish the project files to any static web host. No Node.js installation or build step is required.
+**[Visit Tuhin Enterprise – Live Website](https://website-demo-git-io.netlify.app/)**
 
-The catalog, product filters, cart, wishlist, profile preview, and sample checkout are handled in the browser. The profile, cart, wishlist, and sample orders use that browser's local storage, so they are not shared between visitors or devices. Checkout does not send customer details, process payments, or arrange delivery.
+## Source Code
 
-Product photos are looked up on Wikimedia Commons when they are needed. Exact brand/model matches are preferred and link to their source and attribution. If an exact match is unavailable, the storefront may show a freely licensed photo of the same brand and product type, or a category-level representative photo for mobiles, laptops, audio and wearables, fashion, and beauty; these are visibly labeled because the pictured model may differ. Photo lookup requires an internet connection. Product prices, ratings, reviews, and catalog specifications remain sample storefront data.
+**[View GitHub Repository](https://github.com/tsgtuhin3-star/website-Demo.git.io)**
 
-## Project files
+## Key Features
 
-- `index.html` — storefront markup
-- `style.css` — storefront styles and animations
-- `app.js` — catalog interactions and browser-only demo behavior
-- `dist/app.dev.js` — legacy frontend bundle, not loaded by `index.html`
+- **Product Catalog:** Browse products through an organized storefront.
+- **Product Filtering:** Filter products using available catalog options.
+- **Shopping Cart:** Add, remove, and manage products in the cart.
+- **Wishlist Management:** Save products for future reference.
+- **Profile Preview:** View a sample user profile.
+- **Sample Checkout:** Experience a simulated checkout workflow.
+- **Local Data Persistence:** Store cart, wishlist, profile, and sample order information using browser Local Storage.
+- **Dynamic Product Images:** Retrieve product images from Wikimedia Commons with source links and attribution where available.
+- **Responsive Interface:** Designed for different screen sizes.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and markup |
+| CSS3 | Styling, responsive layouts, and animations |
+| JavaScript | Frontend logic and interactions |
+| Browser Local Storage | Client-side data persistence |
+| Wikimedia Commons | Product image retrieval |
+
+## Project Structure
+
+```text
+website-Demo/
+│
+├── index.html
+├── style.css
+├── app.js
+│
+├── dist/
+│   └── app.dev.js
+│
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+- A modern web browser.
+- Internet connection for external product image retrieval.
+
+No Node.js installation, package manager, or build process is required.
+
+### Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/tsgtuhin3-star/website-Demo.git.io
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd website-Demo.git.io
+   ```
+
+3. Open `index.html` in your browser.
+
+Alternatively, visit the live demo to explore the storefront directly.
+
+## Data Storage and Architecture
+
+This project follows a browser-based frontend architecture.
+
+- Storefront interactions run entirely in the browser.
+- Cart, wishlist, profile, and sample orders use browser Local Storage.
+- Stored data is specific to the browser and device.
+- Product images are retrieved from Wikimedia Commons when required.
+
+## Project Limitations
+
+This is a frontend demonstration project, not a production-ready e-commerce application.
+
+- No backend server or database.
+- No authentication system or admin dashboard.
+- No server-side product or order management APIs.
+- No real payment gateway integration.
+- No actual order processing or delivery management.
+- Product prices, ratings, reviews, and specifications are sample data.
+- Customer data is not synchronized across devices or browsers.
+
+The checkout functionality is simulated and does not transmit customer details or process payments.
+
+## Future Improvements
+
+- Backend integration and database management.
+- Secure user authentication and authorization.
+- Admin dashboard and product management.
+- Real payment gateway integration.
+- Order tracking and management.
+- Server-side product and inventory APIs.
+
+## Author
+
+**Tuhin**
+
+GitHub: [@tsgtuhin3-star](https://github.com/tsgtuhin3-star)
+
+---
+
+*Developed as a frontend development project to explore and implement modern e-commerce interface functionality using core web technologies.*
