@@ -50,7 +50,7 @@ originalPrice: 134900,
 discount: 11,
 rating: 4.7,
 reviewsCount: "12,450",
-image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Hot Deal of the Week",
@@ -70,7 +70,7 @@ originalPrice: 144999,
 discount: 10,
 rating: 4.8,
 reviewsCount: "8,920",
-image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Extra ₹10,000 Off on Exchange",
@@ -90,7 +90,7 @@ originalPrice: 114900,
 discount: 9,
 rating: 4.8,
 reviewsCount: "3,110",
-image: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Bank Offer: ₹5,000 Instant",
@@ -110,7 +110,7 @@ originalPrice: 189990,
 discount: 21,
 rating: 4.6,
 reviewsCount: "1,420",
-image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Pro Gamer Choice",
@@ -130,7 +130,7 @@ originalPrice: 34990,
 discount: 23,
 rating: 4.6,
 reviewsCount: "9,850",
-image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Industry-leading ANC",
@@ -150,7 +150,7 @@ originalPrice: 44900,
 discount: 7,
 rating: 4.7,
 reviewsCount: "4,600",
-image: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Double Tap Gesture",
@@ -170,7 +170,7 @@ originalPrice: 54999,
 discount: 32,
 rating: 4.4,
 reviewsCount: "18,920",
-image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Glyph Interface LED",
@@ -190,7 +190,7 @@ originalPrice: 119999,
 discount: 8,
 rating: 4.7,
 reviewsCount: "4,280",
-image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Pure Google AI",
@@ -205,7 +205,7 @@ originalPrice: 69999,
 discount: 7,
 rating: 4.6,
 reviewsCount: "7,640",
-image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Flagship Speed",
@@ -220,7 +220,7 @@ originalPrice: 109999,
 discount: 9,
 rating: 4.5,
 reviewsCount: "2,190",
-image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Leica Camera Phone",
@@ -235,7 +235,7 @@ originalPrice: 36999,
 discount: 13,
 rating: 4.4,
 reviewsCount: "21,450",
-image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Best Value Camera",
@@ -250,7 +250,7 @@ originalPrice: 35999,
 discount: 11,
 rating: 4.3,
 reviewsCount: "5,870",
-image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Pantone Colour Phone",
@@ -265,7 +265,7 @@ originalPrice: 99999,
 discount: 10,
 rating: 4.6,
 reviewsCount: "3,560",
-image: "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "ZEISS Portrait Camera",
@@ -280,7 +280,7 @@ originalPrice: 109999,
 discount: 9,
 rating: 4.5,
 reviewsCount: "1,890",
-image: "https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Hasselblad Camera",
@@ -295,7 +295,7 @@ originalPrice: 44999,
 discount: 8,
 rating: 4.4,
 reviewsCount: "9,720",
-image: "https://images.unsplash.com/photo-1592286927505-2fd0fdb0b1f7?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Performance Beast",
@@ -310,7 +310,7 @@ originalPrice: 109999,
 discount: 14,
 rating: 4.6,
 reviewsCount: "1,420",
-image: "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Ultimate Gaming",
@@ -325,7 +325,7 @@ originalPrice: 139990,
 discount: 7,
 rating: 4.3,
 reviewsCount: "860",
-image: "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Creator Edition",
@@ -340,7 +340,7 @@ originalPrice: 44999,
 discount: 18,
 rating: 4.1,
 reviewsCount: "4,180",
-image: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Pure Android",
@@ -355,7 +355,7 @@ originalPrice: 64999,
 discount: 11,
 rating: 4.4,
 reviewsCount: "2,760",
-image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Studio Portraits",
@@ -370,7 +370,7 @@ originalPrice: 99990,
 discount: 10,
 rating: 4.2,
 reviewsCount: "740",
-image: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "XMAGE Imaging",
@@ -385,7 +385,7 @@ originalPrice: 154900,
 discount: 6,
 rating: 4.8,
 reviewsCount: "6,480",
-image: "https://images.unsplash.com/photo-1726042543911-8c4a3f8b74e8?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Pro Camera System",
@@ -400,7 +400,7 @@ originalPrice: 84900,
 discount: 5,
 rating: 4.7,
 reviewsCount: "8,930",
-image: "https://images.unsplash.com/photo-1722348828358-0e49f8f4f0f4?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: false,
 dealTag: "Next Generation",
@@ -415,7 +415,7 @@ originalPrice: 69900,
 discount: 14,
 rating: 4.6,
 reviewsCount: "14,280",
-image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&auto=format&fit=crop&q=80",
+
 assured: true,
 isDealOfDay: true,
 dealTag: "Limited Time Price",
@@ -424,209 +424,209 @@ specs: ["128 GB ROM with Super Retina XDR display", "48MP main camera with 2x Te
 {
 id: 25, name: "Samsung Galaxy S24 5G (Onyx Black, 256 GB)", category: "mobiles",
 price: 58999, originalPrice: 74999, discount: 21, rating: 4.6, reviewsCount: "9,540",
-image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Galaxy AI Flagship",
+ assured: true, isDealOfDay: true, dealTag: "Galaxy AI Flagship",
 specs: ["8 GB RAM | 256 GB ROM", "50MP triple camera with 3x telephoto", "Snapdragon 8 Gen 3 for Galaxy", "6.2 inch Dynamic AMOLED 2X display"]
 },
 {
 id: 26, name: "Google Pixel 9 5G (Porcelain, 256 GB)", category: "mobiles",
 price: 79999, originalPrice: 84999, discount: 6, rating: 4.5, reviewsCount: "3,840",
-image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Google AI Camera",
+ assured: true, isDealOfDay: false, dealTag: "Google AI Camera",
 specs: ["12 GB RAM | 256 GB ROM", "50MP wide and 48MP ultrawide cameras", "Google Tensor G4 processor", "6.3 inch Actua OLED display"]
 },
 {
 id: 27, name: "OnePlus 12R 5G (Cool Blue, 256 GB)", category: "mobiles",
 price: 42999, originalPrice: 45999, discount: 7, rating: 4.5, reviewsCount: "11,260",
-image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "All-day Performance",
+ assured: true, isDealOfDay: true, dealTag: "All-day Performance",
 specs: ["16 GB RAM | 256 GB ROM", "50MP Sony IMX890 main camera with OIS", "Snapdragon 8 Gen 2 processor", "5500 mAh battery with 100W charging"]
 },
 {
 id: 28, name: "Xiaomi 14 5G (Jade Green, 512 GB)", category: "mobiles",
 price: 59999, originalPrice: 69999, discount: 14, rating: 4.4, reviewsCount: "4,920",
-image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Leica Optics",
+ assured: true, isDealOfDay: false, dealTag: "Leica Optics",
 specs: ["12 GB RAM | 512 GB ROM", "Leica 50MP triple camera setup", "Snapdragon 8 Gen 3 processor", "6.36 inch 120Hz LTPO AMOLED"]
 },
 {
 id: 29, name: "Redmi Note 14 Pro+ 5G (Titan Black, 256 GB)", category: "mobiles",
 price: 32999, originalPrice: 36999, discount: 11, rating: 4.3, reviewsCount: "8,610",
-image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "200MP OIS Camera",
+ assured: true, isDealOfDay: true, dealTag: "200MP OIS Camera",
 specs: ["8 GB RAM | 256 GB ROM", "200MP OIS camera with 4K video", "MediaTek Dimensity 7300 Ultra", "120Hz curved AMOLED display"]
 },
 {
 id: 30, name: "Motorola Edge 50 Fusion 5G (Marshmallow Blue, 128 GB)", category: "mobiles",
 price: 22999, originalPrice: 24999, discount: 8, rating: 4.2, reviewsCount: "6,430",
-image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Vegan Leather Design",
+ assured: true, isDealOfDay: false, dealTag: "Vegan Leather Design",
 specs: ["8 GB RAM | 128 GB ROM", "50MP LYTIA camera with OIS", "Snapdragon 7s Gen 2 processor", "6.7 inch 144Hz pOLED display"]
 },
 {
 id: 31, name: "Vivo V40 5G (Ganges Blue, 256 GB)", category: "mobiles",
 price: 34999, originalPrice: 38999, discount: 10, rating: 4.3, reviewsCount: "5,280",
-image: "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "ZEISS Portrait Studio",
+ assured: true, isDealOfDay: false, dealTag: "ZEISS Portrait Studio",
 specs: ["8 GB RAM | 256 GB ROM", "ZEISS 50MP dual camera with OIS", "Snapdragon 7 Gen 3 processor", "5500 mAh battery with 80W FlashCharge"]
 },
 {
 id: 32, name: "OPPO Reno 12 Pro 5G (Space Brown, 256 GB)", category: "mobiles",
 price: 36999, originalPrice: 42999, discount: 14, rating: 4.2, reviewsCount: "4,170",
-image: "https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "AI Portrait Camera",
+ assured: true, isDealOfDay: true, dealTag: "AI Portrait Camera",
 specs: ["12 GB RAM | 256 GB ROM", "50MP AI portrait camera with telephoto", "MediaTek Dimensity 7300-Energy", "6.7 inch 120Hz flexible AMOLED"]
 },
 {
 id: 33, name: "realme 13 Pro+ 5G (Monet Gold, 256 GB)", category: "mobiles",
 price: 29999, originalPrice: 33999, discount: 12, rating: 4.2, reviewsCount: "7,920",
-image: "https://images.unsplash.com/photo-1592286927505-2fd0fdb0b1f7?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Sony LYTIA Camera",
+ assured: true, isDealOfDay: false, dealTag: "Sony LYTIA Camera",
 specs: ["12 GB RAM | 256 GB ROM", "50MP Sony LYT-701 OIS camera", "Snapdragon 7s Gen 2 processor", "5200 mAh battery with 80W charging"]
 },
 {
 id: 34, name: "ASUS ROG Phone 8 5G (Rebel Grey, 256 GB)", category: "mobiles",
 price: 79999, originalPrice: 89999, discount: 11, rating: 4.5, reviewsCount: "1,180",
-image: "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "AirTrigger Gaming",
+ assured: true, isDealOfDay: false, dealTag: "AirTrigger Gaming",
 specs: ["16 GB RAM | 256 GB ROM", "50MP gimbal camera with OIS", "Snapdragon 8 Gen 3 processor", "165Hz AMOLED display and 5500 mAh battery"]
 },
 {
 id: 35, name: "Sony Xperia 10 VI 5G (White, 128 GB)", category: "mobiles",
 price: 44990, originalPrice: 49990, discount: 10, rating: 4.1, reviewsCount: "620",
-image: "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "CinemaWide Display",
+ assured: true, isDealOfDay: false, dealTag: "CinemaWide Display",
 specs: ["8 GB RAM | 128 GB ROM", "48MP dual camera with optical stabilisation", "Snapdragon 6 Gen 1 processor", "21:9 OLED display with 3.5mm audio jack"]
 },
 {
 id: 36, name: "Nokia G42 5G (So Pink, 128 GB)", category: "mobiles",
 price: 14999, originalPrice: 17999, discount: 17, rating: 4.0, reviewsCount: "3,920",
-image: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "QuickFix Repairable",
+ assured: true, isDealOfDay: false, dealTag: "QuickFix Repairable",
 specs: ["6 GB RAM | 128 GB ROM", "50MP triple rear camera", "Snapdragon 480+ 5G processor", "5000 mAh battery with 20W charging"]
 },
 {
 id: 37, name: "Honor 200 5G (Moonlight White, 512 GB)", category: "mobiles",
 price: 39999, originalPrice: 44999, discount: 11, rating: 4.3, reviewsCount: "2,470",
-image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Harcourt Portrait Mode",
+ assured: true, isDealOfDay: false, dealTag: "Harcourt Portrait Mode",
 specs: ["12 GB RAM | 512 GB ROM", "50MP portrait camera with OIS", "Snapdragon 7 Gen 3 processor", "5200 mAh battery with 100W charging"]
 },
 {
 id: 38, name: "Huawei Nova 12 Pro 5G (Blue, 256 GB)", category: "mobiles",
 price: 54990, originalPrice: 59990, discount: 8, rating: 4.0, reviewsCount: "480",
-image: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "XMAGE Selfie Camera",
+ assured: true, isDealOfDay: false, dealTag: "XMAGE Selfie Camera",
 specs: ["12 GB RAM | 256 GB ROM", "50MP front portrait camera", "Kirin 8000 chipset", "120Hz OLED display with 100W charging"]
 },
 {
 id: 39, name: "Apple iPhone 15 Plus (Blue, 128 GB)", category: "mobiles",
 price: 69900, originalPrice: 79900, discount: 13, rating: 4.6, reviewsCount: "9,840",
-image: "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Plus Battery Life",
+ assured: true, isDealOfDay: false, dealTag: "Plus Battery Life",
 specs: ["128 GB ROM with 6.7-inch Super Retina XDR", "48MP main camera with 2x telephoto", "A16 Bionic chip", "USB-C charging and Ceramic Shield"]
 },
 {
 id: 40, name: "Samsung Galaxy Z Flip6 5G (Silver Shadow, 256 GB)", category: "mobiles",
 price: 99999, originalPrice: 109999, discount: 9, rating: 4.5, reviewsCount: "3,240",
-image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Foldable Style",
+ assured: true, isDealOfDay: true, dealTag: "Foldable Style",
 specs: ["12 GB RAM | 256 GB ROM", "50MP wide camera with FlexCam", "Snapdragon 8 Gen 3 for Galaxy", "3.4-inch FlexWindow cover display"]
 },
 {
 id: 41, name: "Google Pixel 8a 5G (Bay, 128 GB)", category: "mobiles",
 price: 52999, originalPrice: 56999, discount: 7, rating: 4.4, reviewsCount: "5,670",
-image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Best AI Value",
+ assured: true, isDealOfDay: false, dealTag: "Best AI Value",
 specs: ["8 GB RAM | 128 GB ROM", "64MP Quad Bayer camera with Magic Editor", "Google Tensor G3 processor", "6.1-inch Actua OLED with 120Hz"]
 },
 {
 id: 42, name: "OnePlus Nord 4 5G (Obsidian Midnight, 256 GB)", category: "mobiles",
 price: 32999, originalPrice: 35999, discount: 8, rating: 4.4, reviewsCount: "12,480",
-image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Metal Unibody",
+ assured: true, isDealOfDay: true, dealTag: "Metal Unibody",
 specs: ["8 GB RAM | 256 GB ROM", "50MP Sony LYT-600 OIS camera", "Snapdragon 7+ Gen 3 processor", "5500 mAh battery with 100W charging"]
 },
 {
 id: 43, name: "Xiaomi 14 Civi 5G (Cruise Blue, 256 GB)", category: "mobiles",
 price: 42999, originalPrice: 47999, discount: 10, rating: 4.3, reviewsCount: "3,760",
-image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Leica Portraits",
+ assured: true, isDealOfDay: false, dealTag: "Leica Portraits",
 specs: ["8 GB RAM | 256 GB ROM", "50MP Leica triple camera setup", "Snapdragon 8s Gen 3 processor", "6.55-inch 1.5K AMOLED display"]
 },
 {
 id: 44, name: "Redmi Note 13 5G (Chromatic Purple, 128 GB)", category: "mobiles",
 price: 17999, originalPrice: 20999, discount: 14, rating: 4.2, reviewsCount: "18,520",
-image: "https://images.unsplash.com/photo-1546054454-aa26e2b734c7?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Everyday 5G",
+ assured: true, isDealOfDay: false, dealTag: "Everyday 5G",
 specs: ["6 GB RAM | 128 GB ROM", "108MP main camera", "MediaTek Dimensity 6080 processor", "120Hz AMOLED display"]
 },
 {
 id: 45, name: "Motorola Razr 50 Ultra 5G (Peach Fuzz, 512 GB)", category: "mobiles",
 price: 99999, originalPrice: 109999, discount: 9, rating: 4.4, reviewsCount: "2,180",
-image: "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Flip Phone Pro",
+ assured: true, isDealOfDay: true, dealTag: "Flip Phone Pro",
 specs: ["12 GB RAM | 512 GB ROM", "50MP main and telephoto cameras", "Snapdragon 8s Gen 3 processor", "4.0-inch external pOLED display"]
 },
 {
 id: 46, name: "Vivo X Fold3 Pro 5G (Celestial Black, 512 GB)", category: "mobiles",
 price: 159999, originalPrice: 169999, discount: 6, rating: 4.5, reviewsCount: "920",
-image: "https://images.unsplash.com/photo-1580910051074-3eb694886505?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Foldable Flagship",
+ assured: true, isDealOfDay: false, dealTag: "Foldable Flagship",
 specs: ["16 GB RAM | 512 GB ROM", "ZEISS triple camera with telephoto", "Snapdragon 8 Gen 3 processor", "8.03-inch foldable AMOLED display"]
 },
 {
 id: 47, name: "OPPO F27 Pro+ 5G (Dusk Pink, 256 GB)", category: "mobiles",
 price: 29999, originalPrice: 33999, discount: 12, rating: 4.1, reviewsCount: "5,430",
-image: "https://images.unsplash.com/photo-1598965402089-897ce52e8355?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "IP69 Protection",
+ assured: true, isDealOfDay: false, dealTag: "IP69 Protection",
 specs: ["8 GB RAM | 256 GB ROM", "64MP portrait camera", "MediaTek Dimensity 7050 processor", "120Hz curved AMOLED display"]
 },
 {
 id: 48, name: "realme GT 6T 5G (Fluid Silver, 128 GB)", category: "mobiles",
 price: 30999, originalPrice: 33999, discount: 9, rating: 4.3, reviewsCount: "8,260",
-image: "https://images.unsplash.com/photo-1592286927505-2fd0fdb0b1f7?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Gaming Performance",
+ assured: true, isDealOfDay: true, dealTag: "Gaming Performance",
 specs: ["8 GB RAM | 128 GB ROM", "50MP Sony LYT-600 OIS camera", "Snapdragon 7+ Gen 3 processor", "5500 mAh battery with 120W charging"]
 },
 {
 id: 49, name: "ASUS Zenfone 11 Ultra 5G (Eternal Black, 512 GB)", category: "mobiles",
 price: 89999, originalPrice: 99999, discount: 10, rating: 4.3, reviewsCount: "1,040",
-image: "https://images.unsplash.com/photo-1567581935884-3349723552ca?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Compact Flagship Power",
+ assured: true, isDealOfDay: false, dealTag: "Compact Flagship Power",
 specs: ["16 GB RAM | 512 GB ROM", "50MP gimbal stabilised camera", "Snapdragon 8 Gen 3 processor", "5500 mAh battery with LTPO AMOLED"]
 },
 {
 id: 50, name: "Sony Xperia 1 V 5G (Black, 256 GB)", category: "mobiles",
 price: 109990, originalPrice: 119990, discount: 8, rating: 4.2, reviewsCount: "740",
-image: "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Cinema Pro Creator",
+ assured: true, isDealOfDay: false, dealTag: "Cinema Pro Creator",
 specs: ["12 GB RAM | 256 GB ROM", "Exmor T sensor with ZEISS optics", "Snapdragon 8 Gen 2 processor", "4K HDR OLED 120Hz display"]
 },
 {
 id: 51, name: "Nokia C32 (Charcoal, 128 GB)", category: "mobiles",
 price: 9999, originalPrice: 11999, discount: 17, rating: 3.9, reviewsCount: "6,840",
-image: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Reliable Everyday Phone",
+ assured: true, isDealOfDay: false, dealTag: "Reliable Everyday Phone",
 specs: ["4 GB RAM | 128 GB ROM", "50MP dual rear camera", "Unisoc SC9863A1 processor", "5000 mAh battery with Android 13"]
 },
 {
 id: 52, name: "Honor X9b 5G (Sunrise Orange, 256 GB)", category: "mobiles",
 price: 24999, originalPrice: 28999, discount: 14, rating: 4.2, reviewsCount: "7,120",
-image: "https://images.unsplash.com/photo-1605236453806-6ff36851218e?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Ultra-Bounce Display",
+ assured: true, isDealOfDay: true, dealTag: "Ultra-Bounce Display",
 specs: ["8 GB RAM | 256 GB ROM", "108MP ultra-clear camera", "Snapdragon 6 Gen 1 processor", "5800 mAh battery with curved AMOLED"]
 },
 {
 id: 53, name: "Huawei Mate 60 Pro (Black, 512 GB)", category: "mobiles",
 price: 89990, originalPrice: 99990, discount: 10, rating: 4.1, reviewsCount: "610",
-image: "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "XMAGE Flagship",
+ assured: true, isDealOfDay: false, dealTag: "XMAGE Flagship",
 specs: ["12 GB RAM | 512 GB ROM", "50MP variable aperture camera", "Kirin 9000S processor", "IP68 water and dust resistance"]
 },
 {
 id: 54, name: "Nothing Phone (2a) 5G (Milk, 256 GB)", category: "mobiles",
 price: 27999, originalPrice: 31999, discount: 13, rating: 4.3, reviewsCount: "10,640",
-image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Glyph Design",
+ assured: true, isDealOfDay: true, dealTag: "Glyph Design",
 specs: ["12 GB RAM | 256 GB ROM", "50MP dual camera system", "MediaTek Dimensity 7200 Pro", "6.7-inch flexible AMOLED display"]
 },
 {
-id: 55, name: "Dell XPS 14 (Intel Core Ultra 7, 1TB SSD)", category: "laptops", price: 149990, originalPrice: 169990, discount: 12, rating: 4.5, reviewsCount: "1,840", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Premium Workstation", specs: ["32 GB RAM | 1 TB SSD", "Intel Core Ultra 7 processor", "14.5-inch 3.2K OLED display", "Windows 11 with Intel Arc graphics"]
+id: 55, name: "Dell XPS 14 (Intel Core Ultra 7, 1TB SSD)", category: "laptops", price: 149990, originalPrice: 169990, discount: 12, rating: 4.5, reviewsCount: "1,840",  assured: true, isDealOfDay: true, dealTag: "Premium Workstation", specs: ["32 GB RAM | 1 TB SSD", "Intel Core Ultra 7 processor", "14.5-inch 3.2K OLED display", "Windows 11 with Intel Arc graphics"]
 },
 {
-id: 56, name: "HP Spectre x360 14 (Core Ultra 7, 1TB SSD)", category: "laptops", price: 139990, originalPrice: 159990, discount: 13, rating: 4.4, reviewsCount: "1,260", image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "2-in-1 Convertible", specs: ["16 GB RAM | 1 TB SSD", "Intel Core Ultra 7 processor", "14-inch 2.8K OLED touch display", "360-degree hinge with pen support"]
+id: 56, name: "HP Spectre x360 14 (Core Ultra 7, 1TB SSD)", category: "laptops", price: 139990, originalPrice: 159990, discount: 13, rating: 4.4, reviewsCount: "1,260",  assured: true, isDealOfDay: false, dealTag: "2-in-1 Convertible", specs: ["16 GB RAM | 1 TB SSD", "Intel Core Ultra 7 processor", "14-inch 2.8K OLED touch display", "360-degree hinge with pen support"]
 },
 {
-id: 57, name: "Lenovo Legion 5i Gaming Laptop (Core i7, RTX 4060)", category: "laptops", price: 119990, originalPrice: 139990, discount: 14, rating: 4.6, reviewsCount: "2,420", image: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Gaming Power", specs: ["16 GB RAM | 1 TB SSD", "Intel Core i7 processor", "NVIDIA RTX 4060 graphics", "16-inch WQXGA 165Hz display"]
+id: 57, name: "Lenovo Legion 5i Gaming Laptop (Core i7, RTX 4060)", category: "laptops", price: 119990, originalPrice: 139990, discount: 14, rating: 4.6, reviewsCount: "2,420",  assured: true, isDealOfDay: true, dealTag: "Gaming Power", specs: ["16 GB RAM | 1 TB SSD", "Intel Core i7 processor", "NVIDIA RTX 4060 graphics", "16-inch WQXGA 165Hz display"]
 },
 {
-id: 58, name: "Bose QuietComfort Ultra Headphones", category: "audio", price: 34900, originalPrice: 39900, discount: 13, rating: 4.6, reviewsCount: "4,260", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Immersive Audio", specs: ["Spatial audio with Immersive Modes", "World-class active noise cancellation", "Up to 24 hours battery life", "Bluetooth multipoint connectivity"]
+id: 58, name: "Bose QuietComfort Ultra Headphones", category: "audio", price: 34900, originalPrice: 39900, discount: 13, rating: 4.6, reviewsCount: "4,260",  assured: true, isDealOfDay: true, dealTag: "Immersive Audio", specs: ["Spatial audio with Immersive Modes", "World-class active noise cancellation", "Up to 24 hours battery life", "Bluetooth multipoint connectivity"]
 },
 {
-id: 59, name: "Samsung Galaxy Watch7 Bluetooth (44mm)", category: "audio", price: 33999, originalPrice: 37999, discount: 11, rating: 4.4, reviewsCount: "2,830", image: "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Health Tracking", specs: ["Super AMOLED display", "Sleep and heart-rate monitoring", "Wear OS with Google services", "5ATM water resistance"]
+id: 59, name: "Samsung Galaxy Watch7 Bluetooth (44mm)", category: "audio", price: 33999, originalPrice: 37999, discount: 11, rating: 4.4, reviewsCount: "2,830",  assured: true, isDealOfDay: false, dealTag: "Health Tracking", specs: ["Super AMOLED display", "Sleep and heart-rate monitoring", "Wear OS with Google services", "5ATM water resistance"]
 },
 {
-id: 60, name: "JBL Live Beam 3 True Wireless Earbuds", category: "audio", price: 8999, originalPrice: 12999, discount: 31, rating: 4.3, reviewsCount: "8,140", image: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Adaptive ANC", specs: ["True Adaptive Noise Cancelling", "Up to 48 hours total playback", "Hi-Res Audio wireless", "Smart charging case with display"]
+id: 60, name: "JBL Live Beam 3 True Wireless Earbuds", category: "audio", price: 8999, originalPrice: 12999, discount: 31, rating: 4.3, reviewsCount: "8,140",  assured: true, isDealOfDay: true, dealTag: "Adaptive ANC", specs: ["True Adaptive Noise Cancelling", "Up to 48 hours total playback", "Hi-Res Audio wireless", "Smart charging case with display"]
 },
 {
-id: 61, name: "Levi's 511 Slim Fit Jeans (Dark Indigo)", category: "fashion", price: 2499, originalPrice: 3999, discount: 38, rating: 4.4, reviewsCount: "12,640", image: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Everyday Essential", specs: ["Stretch denim fabric", "Slim fit through seat and thigh", "Classic five-pocket styling", "Machine washable cotton blend"]
+id: 61, name: "Levi's 511 Slim Fit Jeans (Dark Indigo)", category: "fashion", price: 2499, originalPrice: 3999, discount: 38, rating: 4.4, reviewsCount: "12,640",  assured: true, isDealOfDay: true, dealTag: "Everyday Essential", specs: ["Stretch denim fabric", "Slim fit through seat and thigh", "Classic five-pocket styling", "Machine washable cotton blend"]
 },
 {
-id: 62, name: "Adidas Ultraboost Light Running Shoes", category: "fashion", price: 8999, originalPrice: 14999, discount: 40, rating: 4.6, reviewsCount: "5,420", image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Performance Running", specs: ["Lightweight BOOST midsole", "Engineered adidas PRIMEKNIT upper", "Continental rubber outsole", "Regular lace-up closure"]
+id: 62, name: "Adidas Ultraboost Light Running Shoes", category: "fashion", price: 8999, originalPrice: 14999, discount: 40, rating: 4.6, reviewsCount: "5,420",  assured: true, isDealOfDay: false, dealTag: "Performance Running", specs: ["Lightweight BOOST midsole", "Engineered adidas PRIMEKNIT upper", "Continental rubber outsole", "Regular lace-up closure"]
 },
 {
-id: 63, name: "Ray-Ban Aviator Classic Sunglasses", category: "fashion", price: 8490, originalPrice: 9990, discount: 15, rating: 4.7, reviewsCount: "3,180", image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Iconic Style", specs: ["Classic aviator metal frame", "UV-protected G-15 lenses", "Adjustable nose pads", "Includes protective case and cloth"]
+id: 63, name: "Ray-Ban Aviator Classic Sunglasses", category: "fashion", price: 8490, originalPrice: 9990, discount: 15, rating: 4.7, reviewsCount: "3,180",  assured: true, isDealOfDay: true, dealTag: "Iconic Style", specs: ["Classic aviator metal frame", "UV-protected G-15 lenses", "Adjustable nose pads", "Includes protective case and cloth"]
 },
 {
 id: 8,
@@ -637,7 +637,7 @@ originalPrice: 19995,
 discount: 15,
 rating: 4.9,
 reviewsCount: "6,210",
-image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=500&auto=format&fit=crop&q=80",
+
 assured: false,
 isDealOfDay: false,
 dealTag: "Iconic Collector Edition",
@@ -649,49 +649,49 @@ specs: [
 ]
 },
 {
-id: 64, name: "Maybelline New York Fit Me Matte + Poreless Foundation", category: "beauty", price: 549, originalPrice: 699, discount: 21, rating: 4.5, reviewsCount: "9,840", image: "https://images.unsplash.com/photo-1631730486572-226d1c12f952?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Beauty Bestseller", specs: ["Lightweight matte finish", "Controls shine for up to 12 hours", "Available in multiple shades", "Suitable for normal to oily skin"]
+id: 64, name: "Maybelline New York Fit Me Matte + Poreless Foundation", category: "beauty", price: 549, originalPrice: 699, discount: 21, rating: 4.5, reviewsCount: "9,840",  assured: true, isDealOfDay: true, dealTag: "Beauty Bestseller", specs: ["Lightweight matte finish", "Controls shine for up to 12 hours", "Available in multiple shades", "Suitable for normal to oily skin"]
 },
 {
-id: 65, name: "L'Oréal Paris Revitalift Hyaluronic Acid Serum", category: "beauty", price: 799, originalPrice: 999, discount: 20, rating: 4.6, reviewsCount: "7,260", image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Glow Essential", specs: ["1.5% Hyaluronic Acid", "Deeply hydrates and plumps skin", "Dermatologically tested", "Suitable for all skin types"]
+id: 65, name: "L'Oréal Paris Revitalift Hyaluronic Acid Serum", category: "beauty", price: 799, originalPrice: 999, discount: 20, rating: 4.6, reviewsCount: "7,260",  assured: true, isDealOfDay: false, dealTag: "Glow Essential", specs: ["1.5% Hyaluronic Acid", "Deeply hydrates and plumps skin", "Dermatologically tested", "Suitable for all skin types"]
 },
 {
-id: 66, name: "MAC Powder Kiss Lipstick (Mull It Over)", category: "beauty", price: 2250, originalPrice: 2700, discount: 17, rating: 4.7, reviewsCount: "4,180", image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Premium Makeup", specs: ["Soft matte moisture-matte finish", "Buildable color payoff", "Lightweight comfortable texture", "Long-lasting formula"]
+id: 66, name: "MAC Powder Kiss Lipstick (Mull It Over)", category: "beauty", price: 2250, originalPrice: 2700, discount: 17, rating: 4.7, reviewsCount: "4,180",  assured: true, isDealOfDay: true, dealTag: "Premium Makeup", specs: ["Soft matte moisture-matte finish", "Buildable color payoff", "Lightweight comfortable texture", "Long-lasting formula"]
 },
 {
-id: 67, name: "The Body Shop British Rose Body Butter", category: "beauty", price: 1295, originalPrice: 1595, discount: 19, rating: 4.4, reviewsCount: "3,940", image: "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Self Care Pick", specs: ["Rich nourishing body butter", "Infused with rose extract", "Helps soften dry skin", "Cruelty-free beauty care"]
+id: 67, name: "The Body Shop British Rose Body Butter", category: "beauty", price: 1295, originalPrice: 1595, discount: 19, rating: 4.4, reviewsCount: "3,940",  assured: true, isDealOfDay: false, dealTag: "Self Care Pick", specs: ["Rich nourishing body butter", "Infused with rose extract", "Helps soften dry skin", "Cruelty-free beauty care"]
 },
 {
-id: 68, name: "Nykaa Matte To Last Liquid Lipstick", category: "beauty", price: 599, originalPrice: 749, discount: 20, rating: 4.3, reviewsCount: "6,820", image: "https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Trending Shade", specs: ["Highly pigmented color", "Transfer-resistant formula", "Comfortable matte finish", "Easy precision applicator"]
+id: 68, name: "Nykaa Matte To Last Liquid Lipstick", category: "beauty", price: 599, originalPrice: 749, discount: 20, rating: 4.3, reviewsCount: "6,820",  assured: true, isDealOfDay: false, dealTag: "Trending Shade", specs: ["Highly pigmented color", "Transfer-resistant formula", "Comfortable matte finish", "Easy precision applicator"]
 },
 {
-id: 69, name: "Lakmé Absolute Skin Natural Mousse Foundation", category: "beauty", price: 825, originalPrice: 1050, discount: 21, rating: 4.4, reviewsCount: "5,110", image: "https://images.unsplash.com/photo-1522335789203-aabad2a9f9f0?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Makeup Essential", specs: ["Lightweight mousse texture", "Natural matte coverage", "SPF 8 protection", "Blends easily for an even finish"]
+id: 69, name: "Lakmé Absolute Skin Natural Mousse Foundation", category: "beauty", price: 825, originalPrice: 1050, discount: 21, rating: 4.4, reviewsCount: "5,110",  assured: true, isDealOfDay: true, dealTag: "Makeup Essential", specs: ["Lightweight mousse texture", "Natural matte coverage", "SPF 8 protection", "Blends easily for an even finish"]
 },
 {
-id: 70, name: "Minimalist 10% Niacinamide Face Serum", category: "beauty", price: 599, originalPrice: 699, discount: 14, rating: 4.5, reviewsCount: "11,430", image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Skincare Favourite", specs: ["10% Niacinamide with Zinc", "Helps reduce excess oil", "Supports clearer-looking skin", "Fragrance-free formula"]
+id: 70, name: "Minimalist 10% Niacinamide Face Serum", category: "beauty", price: 599, originalPrice: 699, discount: 14, rating: 4.5, reviewsCount: "11,430",  assured: true, isDealOfDay: true, dealTag: "Skincare Favourite", specs: ["10% Niacinamide with Zinc", "Helps reduce excess oil", "Supports clearer-looking skin", "Fragrance-free formula"]
 },
 {
-id: 71, name: "Dove Deeply Nourishing Body Wash", category: "beauty", price: 349, originalPrice: 425, discount: 18, rating: 4.6, reviewsCount: "8,760", image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Daily Care", specs: ["Moisturising body wash", "Mild cleansing formula", "Leaves skin soft and smooth", "Suitable for everyday use"]
+id: 71, name: "Dove Deeply Nourishing Body Wash", category: "beauty", price: 349, originalPrice: 425, discount: 18, rating: 4.6, reviewsCount: "8,760",  assured: true, isDealOfDay: false, dealTag: "Daily Care", specs: ["Moisturising body wash", "Mild cleansing formula", "Leaves skin soft and smooth", "Suitable for everyday use"]
 },
 {
-id: 72, name: "Mamaearth Vitamin C Face Wash", category: "beauty", price: 399, originalPrice: 499, discount: 20, rating: 4.4, reviewsCount: "10,260", image: "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Natural Care", specs: ["Vitamin C and turmeric formula", "Helps remove daily impurities", "Brightens dull-looking skin", "Suitable for all skin types"]
+id: 72, name: "Mamaearth Vitamin C Face Wash", category: "beauty", price: 399, originalPrice: 499, discount: 20, rating: 4.4, reviewsCount: "10,260",  assured: true, isDealOfDay: true, dealTag: "Natural Care", specs: ["Vitamin C and turmeric formula", "Helps remove daily impurities", "Brightens dull-looking skin", "Suitable for all skin types"]
 },
 {
-id: 73, name: "Neutrogena Hydro Boost Water Gel", category: "beauty", price: 950, originalPrice: 1100, discount: 14, rating: 4.6, reviewsCount: "8,910", image: "https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Hydration Pick", specs: ["Hyaluronic acid gel moisturiser", "Oil-free and non-comedogenic", "Lightweight fast-absorbing texture", "Provides long-lasting hydration"]
+id: 73, name: "Neutrogena Hydro Boost Water Gel", category: "beauty", price: 950, originalPrice: 1100, discount: 14, rating: 4.6, reviewsCount: "8,910",  assured: true, isDealOfDay: false, dealTag: "Hydration Pick", specs: ["Hyaluronic acid gel moisturiser", "Oil-free and non-comedogenic", "Lightweight fast-absorbing texture", "Provides long-lasting hydration"]
 },
 {
-id: 74, name: "Cetaphil Gentle Skin Cleanser", category: "beauty", price: 699, originalPrice: 799, discount: 13, rating: 4.7, reviewsCount: "13,540", image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Dermatologist Choice", specs: ["Gentle non-irritating cleanser", "Maintains skin moisture barrier", "Fragrance-free formula", "Ideal for sensitive skin"]
+id: 74, name: "Cetaphil Gentle Skin Cleanser", category: "beauty", price: 699, originalPrice: 799, discount: 13, rating: 4.7, reviewsCount: "13,540",  assured: true, isDealOfDay: true, dealTag: "Dermatologist Choice", specs: ["Gentle non-irritating cleanser", "Maintains skin moisture barrier", "Fragrance-free formula", "Ideal for sensitive skin"]
 },
 {
-id: 75, name: "SUGAR Cosmetics Ace Of Face Foundation Stick", category: "beauty", price: 999, originalPrice: 1199, discount: 17, rating: 4.3, reviewsCount: "4,620", image: "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Makeup Favourite", specs: ["Buildable medium-to-full coverage", "Creamy blendable stick formula", "Travel-friendly packaging", "Natural matte finish"]
+id: 75, name: "SUGAR Cosmetics Ace Of Face Foundation Stick", category: "beauty", price: 999, originalPrice: 1199, discount: 17, rating: 4.3, reviewsCount: "4,620",  assured: true, isDealOfDay: false, dealTag: "Makeup Favourite", specs: ["Buildable medium-to-full coverage", "Creamy blendable stick formula", "Travel-friendly packaging", "Natural matte finish"]
 },
 {
-id: 76, name: "Plum Green Tea Pore Cleansing Face Wash", category: "beauty", price: 429, originalPrice: 575, discount: 25, rating: 4.4, reviewsCount: "7,380", image: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Vegan Beauty", specs: ["Green tea pore cleansing formula", "Helps control excess oil", "Vegan and cruelty-free", "Suitable for combination skin"]
+id: 76, name: "Plum Green Tea Pore Cleansing Face Wash", category: "beauty", price: 429, originalPrice: 575, discount: 25, rating: 4.4, reviewsCount: "7,380",  assured: true, isDealOfDay: false, dealTag: "Vegan Beauty", specs: ["Green tea pore cleansing formula", "Helps control excess oil", "Vegan and cruelty-free", "Suitable for combination skin"]
 },
 {
-id: 77, name: "NIVEA Soft Light Moisturising Cream", category: "beauty", price: 299, originalPrice: 375, discount: 20, rating: 4.5, reviewsCount: "16,820", image: "https://images.unsplash.com/photo-1601049676869-702ea24cfd58?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: true, dealTag: "Everyday Moisture", specs: ["Vitamin E and jojoba oil", "Light non-sticky texture", "For face, body and hands", "Quickly absorbs into skin"]
+id: 77, name: "NIVEA Soft Light Moisturising Cream", category: "beauty", price: 299, originalPrice: 375, discount: 20, rating: 4.5, reviewsCount: "16,820",  assured: true, isDealOfDay: true, dealTag: "Everyday Moisture", specs: ["Vitamin E and jojoba oil", "Light non-sticky texture", "For face, body and hands", "Quickly absorbs into skin"]
 },
 {
-id: 78, name: "Colorbar Stay The Day Finishing Spray", category: "beauty", price: 699, originalPrice: 899, discount: 22, rating: 4.2, reviewsCount: "3,270", image: "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop&q=80", assured: true, isDealOfDay: false, dealTag: "Makeup Fixer", specs: ["Lightweight makeup setting mist", "Helps makeup stay fresh", "Fine even spray application", "Suitable for all skin types"]
+id: 78, name: "Colorbar Stay The Day Finishing Spray", category: "beauty", price: 699, originalPrice: 899, discount: 22, rating: 4.2, reviewsCount: "3,270",  assured: true, isDealOfDay: false, dealTag: "Makeup Fixer", specs: ["Lightweight makeup setting mist", "Helps makeup stay fresh", "Fine even spray application", "Suitable for all skin types"]
 }
 ];
 
@@ -713,13 +713,6 @@ NIVEA: ["Men Deep Impact Face Wash", "Sun Protect SPF 50 Lotion", "Cherry Shine 
 Colorbar: ["Perfect Match Primer", "Velvet Matte Lipstick", "Cheekillusion Blush", "All Day Waterproof Foundation", "Just Smoky Kajal", "Radiant Glow Highlighter", "Zoom & Whoosh Mascara", "Stay The Day Compact", "Cosmetic Brush Set"]
 };
 
-const BEAUTY_IMAGE_POOL = [
-"https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=500&auto=format&fit=crop&q=80"
-];
-
 let nextBeautyProductId = 79;
 Object.entries(BEAUTY_BRAND_EXPANSION).forEach(([brand, names], brandIndex) => {
 names.forEach((name, productIndex) => {
@@ -733,7 +726,6 @@ originalPrice: Math.ceil(price * 1.2 / 10) * 10,
 discount: 17 + ((brandIndex + productIndex) % 16),
 rating: Number((4.2 + ((brandIndex + productIndex) % 7) / 10).toFixed(1)),
 reviewsCount: `${(2400 + brandIndex * 613 + productIndex * 387).toLocaleString('en-IN')}`,
-image: BEAUTY_IMAGE_POOL[(brandIndex + productIndex) % BEAUTY_IMAGE_POOL.length],
 assured: true,
 isDealOfDay: productIndex % 3 === 0,
 dealTag: "Beauty Favourite",
@@ -762,12 +754,6 @@ Honor: ["Honor Magic7 Pro", "Honor Magic6 Pro", "Honor 200 Pro", "Honor 200", "H
 Huawei: ["Huawei Pura 70 Ultra", "Huawei Pura 70 Pro", "Huawei Mate 70 Pro", "Huawei Mate X6", "Huawei Nova 13 Pro", "Huawei Nova 12", "Huawei P60 Pro", "Huawei Mate 60 Pro", "Huawei Nova Y72", "Huawei Enjoy 70"]
 };
 
-const MOBILE_IMAGE_POOL = [
-"https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=80"
-];
-
 let nextMobileProductId = 250;
 Object.entries(MOBILE_MODEL_NAMES).forEach(([brand, models], brandIndex) => {
 if (brand === "iPhone") return;
@@ -783,7 +769,6 @@ originalPrice: Math.ceil(price * 1.12 / 100) * 100,
 discount: 8 + ((brandIndex + modelIndex) % 23),
 rating: Number((4.2 + ((brandIndex + modelIndex) % 7) / 10).toFixed(1)),
 reviewsCount: `${(1800 + brandIndex * 731 + modelIndex * 419).toLocaleString('en-IN')}`,
-image: MOBILE_IMAGE_POOL[(brandIndex + modelIndex) % MOBILE_IMAGE_POOL.length],
 assured: true,
 isDealOfDay: modelIndex % 3 === 0,
 dealTag: "Mobile Bestseller",
@@ -844,7 +829,7 @@ IPHONE_MODEL_CATALOG.push({
   year: name === "iPhone 16e" ? 2025 : year,
   ram: override.ram || generationRam,
   storage: [...(override.storage || generationStorage)],
-  colors: [...(override.colors || generationColors)],
+  colors: [...new Set([...(override.colors || generationColors), "Black"])],
   startingPrice
 });
 });
@@ -884,7 +869,6 @@ const product = {
   discount: 10,
   rating: 4.6,
   reviewsCount: "2,450",
-  image: MOBILE_IMAGE_POOL[modelIndex % MOBILE_IMAGE_POOL.length],
   assured: true,
   isDealOfDay: false,
   dealTag: "Choose your iPhone",
@@ -977,9 +961,11 @@ const colorCandidate = details.split(",")[0].trim();
 const isNetworkLabel = ["5G", "4G", "LTE", "Wi-Fi"].includes(colorCandidate.toUpperCase());
 let modelColor = colorCandidate;
 if (isNetworkLabel) modelColor = "";
-return modelColor
-  ? [modelColor, ...palette.filter(color => color.toLowerCase() !== modelColor.toLowerCase()).slice(0, 3)]
-  : palette.slice(0, 4);
+const colors = modelColor
+ ? [modelColor, ...palette.filter(color => color.toLowerCase() !== modelColor.toLowerCase()).slice(0, 3)]
+ : palette.slice(0, 4);
+if (!colors.some(color => color.toLowerCase() === "black")) colors.push("Black");
+return colors;
 }
 
 function getAndroidMobileOptions(product) {
@@ -1047,7 +1033,7 @@ const brand = getCategoryBrand(product, "laptops");
 return {
   ram: getLaptopRamChoices(ramBase).map(value => `${value} GB`),
   storage: storageChoices.map(value => value >= 1024 ? `${value / 1024} TB` : `${value} GB`),
-  colors: LAPTOP_COLOUR_PALETTES[brand] || ["Silver", "Gray", "Black"],
+  colors: [...new Set([...(LAPTOP_COLOUR_PALETTES[brand] || ["Silver", "Gray"]), "Black"])],
   defaultRam: `${ramBase} GB`,
   defaultStorage: storageBase >= 1024 ? `${storageBase / 1024} TB` : `${storageBase} GB`
 };
@@ -1068,6 +1054,419 @@ return PRODUCTS.find(product => product.id === productId)
 || IPHONE_PRODUCTS.find(product => product.id === productId);
 }
 
+const productImageCache = new Map();
+const productImageSearchCache = new Map();
+const PRODUCT_IMAGE_STOP_WORDS = new Set([
+  'a', 'an', 'the', 'and', 'or', 'for', 'with', 'in', 'on', 'of',
+  'new', 'latest', 'edition', 'generation', 'gen', 'series', 'model',
+  'wireless', 'bluetooth', 'active', 'noise', 'cancelling', 'canceling',
+  'headphones', 'headphone', 'earbuds', 'earbud', 'laptop', 'notebook',
+  'gaming', 'smartphone', 'smart', 'phone', 'mobile', 'tablet', 'watch',
+  'speaker', 'display', 'inch', 'inches', 'ram', 'rom', 'ssd', 'gb', 'tb',
+  'mah', 'mp', '5g', '4g', 'wifi', 'wi-fi', 'usb', 'type', 'black',
+  'white', 'silver', 'gray', 'grey', 'blue', 'green', 'red', 'gold',
+  'pink', 'purple', 'natural', 'titanium', 'midnight', 'storage',
+  'camera', 'processor', 'battery', 'graphics', 'colour', 'color', 'gps',
+  'true', 'running', 'shoes', 'shoe', 'sneakers', 'sneaker', 'sunglasses',
+  'lenses', 'lens', 'jeans', 'foundation', 'serum', 'lipstick', 'butter',
+  'wash', 'cream', 'body', 'paris', 'york', 'indigo', 'obsidian', 'dark'
+]);
+const PRODUCT_IMAGE_QUERY_STOP_WORDS = new Set([
+  'new', 'latest', 'wireless', 'bluetooth', 'active', 'noise',
+  'cancelling', 'canceling', 'gaming', 'inch', 'inches', 'ram', 'rom',
+  'ssd', 'gb', 'tb', 'mah', 'mp', '5g', '4g', 'wifi', 'usb', 'type',
+  'storage', 'camera', 'processor', 'battery', 'graphics', 'gps', 'true',
+  'running', 'shoes', 'shoe', 'sneakers', 'sneaker', 'sunglasses', 'lenses',
+  'lens', 'jeans', 'foundation', 'serum', 'lipstick', 'butter', 'wash',
+  'cream', 'body', 'paris', 'york', 'indigo', 'obsidian', 'dark'
+]);
+const PRODUCT_IMAGE_VARIANT_TOKENS = new Set([
+  'pro', 'max', 'plus', 'ultra', 'mini', 'lite', 'xl', 'fe', 'fold',
+  'flip', 'se', 'air', 'active', 'classic', 'shooter', 'wayfarer',
+  'clubmaster', 'prime', 'neo', 'edge'
+]);
+const PRODUCT_IMAGE_EXCLUDED_CONTEXT = /\b(logo|icon|diagram|chart|schematic|comparison|collage|poster|wordmark|screenshot|screencap|video frame|hands-on impressions|vector|illustration|versus|vs|camera of|camera module|close[- ]?up)\b|\.(?:svg|gif|webm|ogv|ogg|mp4|mov|pdf)\b/i;
+const PRODUCT_IMAGE_EXCLUDED_BEAUTY_CONTEXT = /\b(woman|women|man|men|person|people|portrait|dancer|contestant|makeup look|wearing)\b/i;
+
+function getProductImageBaseName(product) {
+  return product.name
+    .replace(/\s+\((?=[^)]*(?:,|\b\d+(?:\.\d+)?\s*(?:GB|TB|RAM|ROM)\b))[^)]*\)\s*$/i, '')
+    .replace(/\b(?:19|20)\d{2}\b/g, '');
+}
+
+function getProductImageSearchNames(product) {
+  const nameTokens = normalizeProductImageText(getProductImageBaseName(product))
+    .split(' ')
+    .filter(token => !PRODUCT_IMAGE_QUERY_STOP_WORDS.has(token)
+      && !PRODUCT_IMAGE_STOP_WORDS.has(token));
+  const brandTokens = normalizeProductImageText(getCategoryBrand(product, product.category)).split(' ');
+  const queries = [
+    nameTokens.join(' '),
+    nameTokens.filter(token => !brandTokens.includes(token)).join(' ')
+  ];
+  return [...new Set(queries.filter(query => query.length > 0))];
+}
+
+function getProductImageSearchName(product) {
+  return getProductImageSearchNames(product)[0];
+}
+
+function getProductImageCategory(product) {
+  if (product.category === 'mobiles') return 'smartphone';
+  if (product.category === 'laptops') return 'laptop';
+  const name = normalizeProductImageText(product.name);
+  if (product.category === 'audio') {
+    if (/\b(earbuds|earphones|airpods)\b/.test(name)) return 'earbuds';
+    if (/\b(watch|smartwatch|fitness tracker|band)\b/.test(name)) return 'smartwatch';
+    if (/\b(speaker|soundbar)\b/.test(name)) return 'speaker';
+    return 'headphones';
+  }
+  if (product.category === 'fashion') {
+    if (/\b(sunglasses|eyewear|glasses)\b/.test(name)) return 'sunglasses';
+    if (/\b(jeans|denim)\b/.test(name)) return 'jeans';
+    if (/\b(shoes|sneakers|footwear)\b/.test(name)) return 'sneakers';
+    return 'clothing';
+  }
+  if (product.category === 'beauty') {
+    if (/\bbody butter\b/.test(name)) return 'body butter';
+    if (/\blipstick\b/.test(name)) return 'lipstick';
+    if (/\bfoundation\b/.test(name)) return 'foundation';
+    if (/\bserum\b/.test(name)) return 'serum';
+    if (/\b(face wash|cleanser)\b/.test(name)) return 'cleanser';
+    if (/\bbody wash\b/.test(name)) return 'body wash';
+    if (/\b(shampoo|conditioner)\b/.test(name)) return 'shampoo';
+    if (/\b(sunscreen|sunblock)\b/.test(name)) return 'sunscreen';
+    if (/\b(moisturizer|moisturiser|cream|gel)\b/.test(name)) return 'moisturizer';
+    if (/\b(spray|mist|setting spray)\b/.test(name)) return 'cosmetic spray';
+    return 'skincare product';
+  }
+  return '';
+}
+
+function getProductImageCategoryTerms(product) {
+  const category = getProductImageCategory(product);
+  const aliases = {
+    smartphone: ['smartphone', 'mobile phone', 'phone', 'mobile'],
+    laptop: ['laptop', 'notebook'],
+    earbuds: ['earbuds', 'earbud', 'earphones', 'earphone'],
+    smartwatch: ['smartwatch', 'fitness tracker', 'watch'],
+    speaker: ['speaker', 'soundbar', 'loudspeaker'],
+    headphones: ['headphones', 'headset'],
+    sunglasses: ['sunglasses', 'eyewear', 'glasses'],
+    jeans: ['jeans', 'denim'],
+    sneakers: ['sneakers', 'shoes', 'footwear'],
+    clothing: ['clothing', 'apparel', 'garment'],
+    'body butter': ['body butter', 'body cream'],
+    lipstick: ['lipstick', 'makeup'],
+    foundation: ['foundation', 'makeup'],
+    serum: ['serum', 'skincare'],
+    cleanser: ['cleanser', 'face wash', 'facial cleanser'],
+    'body wash': ['body wash', 'shower gel'],
+    shampoo: ['shampoo', 'conditioner', 'hair care'],
+    sunscreen: ['sunscreen', 'sunblock'],
+    moisturizer: ['moisturizer', 'moisturiser', 'cream', 'gel'],
+    'cosmetic spray': ['cosmetic spray', 'makeup spray', 'setting spray'],
+    'skincare product': ['skincare', 'cosmetic', 'beauty product']
+  };
+  return aliases[category] || [];
+}
+
+function normalizeProductImageText(text) {
+  return text
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function containsOrderedTokens(text, tokens) {
+  let tokenIndex = 0;
+  for (const token of text.split(' ')) {
+    if (token === tokens[tokenIndex]) tokenIndex += 1;
+    if (tokenIndex === tokens.length) return true;
+  }
+  return false;
+}
+
+function getProductImageMatchScore(product, fileTitle, description = '', matchType = 'exact') {
+  const productName = normalizeProductImageText(getProductImageBaseName(product));
+  const brand = getCategoryBrand(product, product.category);
+  const normalizedTitle = normalizeProductImageText(fileTitle);
+  const searchableText = ` ${normalizeProductImageText(`${fileTitle} ${description}`)} `;
+  const brandAliases = brand === 'iPhone'
+    ? ['iphone', 'apple']
+    : brand === 'Apple' && /\bMacBook\b/i.test(product.name)
+      ? ['apple', 'macbook']
+      : [normalizeProductImageText(brand)];
+  const hasBrand = brandAliases.some(alias => alias.split(' ').every(token => searchableText.includes(` ${token} `)));
+
+  const brandTokens = new Set(brandAliases.flatMap(alias => normalizeProductImageText(alias).split(' ')));
+  const sourceTokens = productName.split(' ');
+  const modelTokens = sourceTokens
+    .filter(token => (token.length > 1 || /^\d$/.test(token))
+      && !/^(?:19|20)\d{2}$/.test(token) && !PRODUCT_IMAGE_STOP_WORDS.has(token)
+      && !brandTokens.has(token));
+  const titleTokens = new Set(normalizedTitle.split(' '));
+  const productTokens = new Set(productName.split(' '));
+  const hasSharedVariantPhoto = normalizedTitle.includes(' and ')
+    && normalizedTitle.includes(' pro and pro max')
+    && productTokens.has('pro');
+  const hasConflictingVariant = [...PRODUCT_IMAGE_VARIANT_TOKENS].some(token => titleTokens.has(token)
+    && !productTokens.has(token));
+  if (hasConflictingVariant && !hasSharedVariantPhoto) return 0;
+
+  if (matchType === 'exact') {
+    if (!hasBrand || modelTokens.length === 0) return 0;
+
+    const titleHasModel = containsOrderedTokens(normalizedTitle, modelTokens);
+    const descriptionHasModel = containsOrderedTokens(normalizeProductImageText(description), modelTokens);
+    if (!titleHasModel && !descriptionHasModel) return 0;
+
+    const numericAnchors = sourceTokens.reduce((anchors, token, index) => {
+      if (!/^\d$/.test(token)) return anchors;
+      const context = sourceTokens[index - 1];
+      if (context && searchableText.includes(` ${context} ${token} `)) {
+        anchors.push(token);
+      }
+      return anchors;
+    }, []);
+    if (numericAnchors.length !== modelTokens.filter(token => /^\d$/.test(token)).length) return 0;
+    return titleHasModel ? 2 : 1;
+  }
+
+  const categoryTerms = getProductImageCategoryTerms(product)
+    .map(normalizeProductImageText);
+  const hasCategory = categoryTerms.some(term => searchableText.includes(` ${term} `));
+  const hasCategoryInTitle = categoryTerms.some(term => ` ${normalizedTitle} `.includes(` ${term} `));
+  if (!hasCategory || (matchType === 'category' && !hasCategoryInTitle)
+    || (matchType === 'brand' && !hasBrand)
+    || (matchType === 'category' && product.category === 'beauty'
+      && PRODUCT_IMAGE_EXCLUDED_BEAUTY_CONTEXT.test(normalizedTitle))) return 0;
+  return hasBrand ? 1 : 0.5;
+}
+
+async function searchLicensedProductImage(product, searchName, matchType = 'exact') {
+  let searchPromise = productImageSearchCache.get(searchName);
+  if (!searchPromise) {
+    const parameters = new URLSearchParams({
+      action: 'query',
+      generator: 'search',
+      gsrsearch: searchName,
+      gsrnamespace: '6',
+      gsrlimit: '50',
+      prop: 'imageinfo',
+      iiprop: 'url|extmetadata',
+      iiurlwidth: '900',
+      format: 'json',
+      origin: '*'
+    });
+    searchPromise = (async () => {
+      const response = await fetch(`https://commons.wikimedia.org/w/api.php?${parameters}`);
+      if (!response.ok) throw new Error(`Wikimedia Commons returned HTTP ${response.status}.`);
+
+      const result = await response.json();
+      if (result.error) {
+        throw new Error(result.error.info || 'Wikimedia Commons could not search for this product.');
+      }
+
+      return Object.values(result.query?.pages || {})
+        .filter(page => !PRODUCT_IMAGE_EXCLUDED_CONTEXT.test(page.title))
+        .map(page => {
+          const imageInfo = page.imageinfo?.[0];
+          const description = imageInfo?.extmetadata?.ImageDescription?.value || '';
+          return imageInfo?.thumburl ? {
+            title: page.title,
+            imageUrl: imageInfo.thumburl,
+            sourceUrl: imageInfo.descriptionurl,
+            license: imageInfo.extmetadata?.LicenseShortName?.value || '',
+            artist: imageInfo.extmetadata?.Artist?.value || '',
+            description
+          } : null;
+        })
+        .filter(candidate => candidate && candidate.license
+          && !PRODUCT_IMAGE_EXCLUDED_CONTEXT.test(`${candidate.title} ${candidate.description}`)
+          && /\.(?:jpe?g|png|webp)(?:\?|$)/i.test(candidate.imageUrl));
+    })();
+    productImageSearchCache.set(searchName, searchPromise);
+  }
+
+  let searchResults;
+  try {
+    searchResults = await searchPromise;
+  } catch (error) {
+    if (productImageSearchCache.get(searchName) === searchPromise) {
+      productImageSearchCache.delete(searchName);
+    }
+    throw error;
+  }
+
+  const candidates = searchResults
+    .map(candidate => ({
+      ...candidate,
+      matchType,
+      score: getProductImageMatchScore(product, candidate.title, candidate.description, matchType)
+    }))
+    .filter(candidate => candidate.score > 0)
+    .sort((left, right) => right.score - left.score);
+  return candidates[0] || null;
+}
+
+async function findLicensedProductImage(product) {
+  const category = getProductImageCategory(product);
+  const searches = getProductImageSearchNames(product).map(searchName => ({
+    searchName,
+    matchType: 'exact'
+  }));
+  if (category) {
+    const brand = getCategoryBrand(product, product.category);
+    searches.push(
+      { searchName: `${brand} ${category}`, matchType: 'brand' },
+      { searchName: `${category} product`, matchType: 'category' }
+    );
+  }
+
+  let lastSearchError;
+  for (const search of searches) {
+    try {
+      const photo = await searchLicensedProductImage(product, search.searchName, search.matchType);
+      if (photo) return photo;
+    } catch (error) {
+      lastSearchError = error;
+    }
+  }
+
+  if (lastSearchError) throw lastSearchError;
+  return null;
+}
+
+function renderProductPhotoMarkup(product, className, showSpecs = false, imageId = '') {
+  const specs = showSpecs && Array.isArray(product.specs)
+    ? `<div class="product-photo-specs"><strong>Key specifications</strong>${product.specs.slice(0, 2).map(spec => `<span>${escapeHtml(spec)}</span>`).join('')}</div>`
+    : '';
+  return `
+    <img class="${className} product-photo-image" ${imageId ? `id="${imageId}"` : ''} data-product-image-id="${product.id}"
+      alt="${escapeHtml(product.name)} — product photo" loading="lazy" decoding="async">
+    <div class="product-photo-status" data-photo-status="${product.id}" role="status">Finding product photo…</div>
+    <div class="product-photo-label" data-photo-label="${product.id}" hidden></div>
+    ${specs}
+    <a class="product-photo-credit" data-photo-credit="${product.id}" onclick="event.stopPropagation()" target="_blank" rel="noopener noreferrer" hidden></a>
+  `;
+}
+
+function setProductPhotoStatus(image, message, product, retry = false) {
+  const status = image.closest('.product-photo-frame')?.querySelector('.product-photo-status');
+  if (!status) return;
+
+  status.replaceChildren();
+  const text = document.createElement('span');
+  text.textContent = message;
+  status.append(text);
+
+  if (retry) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = 'Retry';
+    button.addEventListener('click', () => {
+      productImageCache.delete(product.id);
+      loadProductPhoto(image, product);
+    }, { once: true });
+    status.append(button);
+  } else if (message.startsWith('No licensed photo')) {
+    const link = document.createElement('a');
+    const searchUrl = new URL('https://commons.wikimedia.org/wiki/Special:MediaSearch');
+    searchUrl.searchParams.set('type', 'image');
+    searchUrl.searchParams.set('search', getProductImageSearchName(product));
+    link.href = searchUrl.href;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'Search photos';
+    status.append(link);
+  }
+}
+
+async function loadProductPhoto(image, product) {
+  setProductPhotoStatus(image, 'Finding product photo…', product);
+
+  try {
+    let imagePromise = productImageCache.get(product.id);
+    if (!imagePromise) {
+      imagePromise = findLicensedProductImage(product);
+      productImageCache.set(product.id, imagePromise);
+    }
+
+    const photo = await imagePromise;
+    if (!image.isConnected) return;
+    if (!photo) {
+      setProductPhotoStatus(image, 'No licensed photo found for this product type.', product);
+      image.classList.add('product-photo-unavailable');
+      const heroFrame = image.closest('.slide-photo');
+      if (heroFrame) heroFrame.hidden = true;
+      return;
+    }
+
+    const credit = image.closest('.product-photo-frame')?.querySelector(`[data-photo-credit="${product.id}"]`);
+    const photoLabel = image.closest('.product-photo-frame')?.querySelector(`[data-photo-label="${product.id}"]`);
+    image.addEventListener('load', () => {
+      image.classList.add('product-photo-loaded');
+      const status = image.closest('.product-photo-frame')?.querySelector('.product-photo-status');
+      if (status) status.hidden = true;
+      if (photoLabel && photo.matchType !== 'exact') {
+        photoLabel.textContent = photo.matchType === 'brand'
+          ? `Representative ${getCategoryBrand(product, product.category)} ${getProductImageCategory(product)} photo · model may differ`
+          : `Representative ${getProductImageCategory(product)} photo · model may differ`;
+        photoLabel.hidden = false;
+        image.alt = `${product.name} — representative photo; exact model may differ`;
+      }
+    }, { once: true });
+    image.addEventListener('error', () => {
+      image.classList.add('product-photo-unavailable');
+      setProductPhotoStatus(image, 'The licensed photo could not be displayed.', product, true);
+    }, { once: true });
+
+    if (credit) {
+      credit.href = photo.sourceUrl;
+      const artistName = new DOMParser().parseFromString(photo.artist, 'text/html').body.textContent.trim();
+      credit.textContent = `Photo: ${artistName || 'Wikimedia Commons'}${photo.license ? ` · ${photo.license}` : ''}`;
+      credit.hidden = false;
+    }
+    image.src = photo.imageUrl;
+  } catch (error) {
+    if (!image.isConnected) return;
+    setProductPhotoStatus(image, 'Could not load a licensed product photo.', product, true);
+    console.error(`Unable to load a licensed photo for ${product.name}:`, error);
+  }
+}
+
+let productPhotoObserver;
+function observeProductPhotos(root = document) {
+  const images = root.querySelectorAll('.product-photo-image:not([data-photo-observed])');
+  if (!images.length) return;
+
+  if ('IntersectionObserver' in window) {
+    productPhotoObserver ||= new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        productPhotoObserver.unobserve(entry.target);
+        const product = findProductById(Number(entry.target.dataset.productImageId));
+        if (product) loadProductPhoto(entry.target, product);
+      });
+    }, { rootMargin: '320px 0px' });
+
+    images.forEach(image => {
+      image.dataset.photoObserved = 'true';
+      productPhotoObserver.observe(image);
+    });
+    return;
+  }
+
+  images.forEach(image => {
+    image.dataset.photoObserved = 'true';
+    const product = findProductById(Number(image.dataset.productImageId));
+    if (product) loadProductPhoto(image, product);
+  });
+}
+
 const AUDIO_WEARABLE_NAMES = {
 Apple: ["AirPods Pro (2nd Gen)", "AirPods (3rd Gen)", "AirPods Max", "Apple Watch Series 10", "Apple Watch Ultra 2", "Apple Watch SE", "AirPods Pro USB-C", "Beats Studio Pro", "Beats Fit Pro", "Beats Solo 4"],
 Samsung: ["Galaxy Buds3 Pro", "Galaxy Buds3", "Galaxy Buds FE", "Galaxy Watch7", "Galaxy Watch Ultra", "Galaxy Watch6 Classic", "Galaxy Watch6", "Galaxy Buds2 Pro", "Galaxy Buds2", "Galaxy Fit3"],
@@ -1080,12 +1479,6 @@ OnePlus: ["OnePlus Buds Pro 3", "OnePlus Buds 3", "OnePlus Nord Buds 3 Pro", "On
 Garmin: ["Venu 3 Smartwatch", "Forerunner 265", "Fenix 7 Pro", "Instinct 2 Solar", "Vivoactive 5", "Lily 2 Smartwatch", "Epix Pro Gen 2", "Forerunner 165", "Vivoactive 4", "Approach S70"],
 Amazfit: ["Balance Smartwatch", "GTR 4 Smartwatch", "GTS 4 Smartwatch", "Active Edge Smartwatch", "Bip 5 Smartwatch", "Cheetah Pro Smartwatch", "T-Rex 3 Smartwatch", "GTR Mini Smartwatch", "Band 7 Fitness Tracker", "Falcon Premium Smartwatch"]
 };
-
-const AUDIO_IMAGE_POOL = [
-"https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop&q=80",
-"https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=500&auto=format&fit=crop&q=80"
-];
 
 let nextAudioProductId = 400;
 Object.entries(AUDIO_WEARABLE_NAMES).forEach(([brand, models], brandIndex) => {
@@ -1101,7 +1494,6 @@ originalPrice: Math.ceil(price * 1.18 / 10) * 10,
 discount: 12 + ((brandIndex + modelIndex) % 24),
 rating: Number((4.2 + ((brandIndex + modelIndex) % 7) / 10).toFixed(1)),
 reviewsCount: `${(2100 + brandIndex * 527 + modelIndex * 381).toLocaleString('en-IN')}`,
-image: AUDIO_IMAGE_POOL[(brandIndex + modelIndex) % AUDIO_IMAGE_POOL.length],
 assured: true,
 isDealOfDay: modelIndex % 3 === 0,
 dealTag: "Audio Bestseller",
@@ -1121,67 +1513,22 @@ cart: JSON.parse(localStorage.getItem('fk_cart')) || [],
 wishlist: JSON.parse(localStorage.getItem('fk_wishlist')) || [],
 currentSlide: 0
 };
-let backendConfig = { available: false, razorpayEnabled: false, keyId: '' };
 let nextCartEntryId = 100000 + state.cart.reduce((max, item) => Math.max(max, item.cartEntryId || 0), 0);
-let activePaymentOrder = null;
-let paymentConfirmationPending = false;
-let razorpayScriptPromise = null;
-
-async function loadBackendStore() {
-try {
-const [catalogResponse, configResponse] = await Promise.all([
-fetch('/api/products'),
-fetch('/api/config')
-]);
-if (!catalogResponse.ok || !configResponse.ok) throw new Error('The store backend returned an error.');
-const [catalog, config] = await Promise.all([catalogResponse.json(), configResponse.json()]);
-if (!Array.isArray(catalog.products) || !Array.isArray(catalog.iphoneProducts) ||
-   !config.payments || typeof config.payments.razorpayEnabled !== 'boolean') {
-throw new Error('The store backend returned an invalid response.');
-}
-PRODUCTS.splice(0, PRODUCTS.length, ...catalog.products);
-IPHONE_PRODUCTS.splice(0, IPHONE_PRODUCTS.length, ...catalog.iphoneProducts);
-backendConfig = { available: true, ...config.payments };
-} catch (error) {
-backendConfig = { available: false, razorpayEnabled: false, keyId: '' };
-console.warn('Store backend could not be loaded.', error);
-}
-
-const onlinePayment = document.querySelector('.payment-method input[name="paymentMethod"][value="razorpay"]');
-if (onlinePayment) {
-onlinePayment.closest('.payment-method').hidden = !backendConfig.razorpayEnabled;
-onlinePayment.closest('.payment-method').style.display = backendConfig.razorpayEnabled ? '' : 'none';
-}
-if (!backendConfig.razorpayEnabled) {
-const cashOnDelivery = document.querySelector('input[name="paymentMethod"][value="cod"]');
-if (cashOnDelivery) cashOnDelivery.checked = true;
-const note = document.querySelector('.payment-demo-note');
-if (note) {
-note.textContent = backendConfig.available
-? 'Online payments are unavailable until Razorpay test keys are added to .env and the server is restarted.'
-: 'Store backend is not connected. Start node server.js and open this store from http://127.0.0.1:3000.';
-}
-} else {
-const note = document.querySelector('.payment-demo-note');
-if (note) note.textContent = 'Online payments open in the secure payment provider checkout.';
-}
-}
 
 // ==========================================
 // 3. INITIALIZATION ON DOM LOAD
 // ==========================================
-document.addEventListener('DOMContentLoaded', async () => {
-await loadBackendStore();
+document.addEventListener('DOMContentLoaded', () => {
 initEnterpriseLogin();
 renderDealsStrip();
 renderProducts();
+observeProductPhotos(document);
 updateCartBadge();
 updateWishlistBadge();
 initCarousel();
 startCountdownTimer();
 initSearchInput();
 initMobileInterface();
-initPaymentMethods();
 });
 
 // ==========================================
@@ -1210,11 +1557,6 @@ const loginProfileFields = document.getElementById('loginProfileFields');
 const loginTitle = document.getElementById('loginTitle');
 const loginSubtitle = document.querySelector('.login-card-subtitle');
 const loginSubmitLabel = loginForm.querySelector('.enterprise-login-btn span');
-const passwordInput = document.getElementById('loginPassword');
-const confirmPasswordField = document.querySelector('.confirm-password-field');
-const confirmPasswordInput = document.getElementById('confirmPassword');
-const passwordToggle = document.getElementById('passwordToggle');
-const forgotPasswordLink = document.getElementById('forgotPasswordLink');
 const welcomeVoiceToggle = document.getElementById('loginVoiceToggle');
 const welcomeVoiceStatus = document.getElementById('loginVoiceStatus');
 
@@ -1313,8 +1655,8 @@ const initials = displayName
 localStorage.setItem('te_identity', cleanIdentity);
 localStorage.setItem('te_authenticated', 'true');
 loginButton.classList.add('signed-in');
-loginButton.innerHTML = '<span class="account-dot"></span><span>Signed in</span>';
-loginButton.setAttribute('aria-label', 'Signed in to Tuhin Enterprise');
+loginButton.innerHTML = '<span class="account-dot"></span><span>Profile active</span>';
+loginButton.setAttribute('aria-label', 'Demo profile active');
 accountName.textContent = displayName;
 accountIdentity.textContent = cleanIdentity;
 accountDetailsIdentity.textContent = cleanIdentity;
@@ -1330,7 +1672,7 @@ profileLocation.textContent = savedLocation || 'Not added';
 document.body.classList.add('login-active');
 loginScreen.classList.remove('is-hidden', 'login-complete');
 
-// If previously authenticated, restore the signed-in state in the header
+// Restore the browser-only demo profile in the header.
 if (localStorage.getItem('te_authenticated') === 'true') {
 setAuthenticated();
 }
@@ -1342,7 +1684,7 @@ ordersHistory.innerHTML = '';
 if (orders.length === 0) {
 const empty = document.createElement('p');
 empty.className = 'orders-empty';
-empty.textContent = 'No orders yet. Your completed purchases will appear here.';
+empty.textContent = 'No demo orders saved in this browser yet.';
 ordersHistory.appendChild(empty);
 return;
 }
@@ -1364,11 +1706,6 @@ ordersHistory.appendChild(card);
 
 loginForm.addEventListener('submit', (event) => {
 event.preventDefault();
-if (loginForm.classList.contains('create-mode') && passwordInput.value !== confirmPasswordInput.value) {
-confirmPasswordInput.focus();
-showToast('Passwords do not match.');
-return;
-}
 welcomeSpeech?.cancel();
 localStorage.setItem('te_name', document.getElementById('loginName').value.trim());
 localStorage.setItem('te_phone', document.getElementById('loginPhone').value.trim());
@@ -1379,34 +1716,20 @@ setTimeout(() => {
 loginScreen.classList.add('is-hidden');
 document.body.classList.remove('login-active');
 }, 650);
-showToast('Welcome to Tuhin Enterprise! ✨');
+showToast('Welcome to the Tuhin Enterprise demo! ✨');
 });
 
 createAccountLink.addEventListener('click', () => {
 const creatingAccount = loginForm.classList.toggle('create-mode');
 loginProfileFields.hidden = !creatingAccount;
-confirmPasswordField.hidden = !creatingAccount;
-confirmPasswordInput.required = creatingAccount;
-loginTitle.textContent = creatingAccount ? 'Create your account' : 'Welcome back';
+loginTitle.textContent = creatingAccount ? 'Create your demo profile' : 'Welcome to the demo';
 loginSubtitle.textContent = creatingAccount
-? 'Create a secure account to manage your Tuhin shopping.'
-: 'Sign in to continue to Tuhin Enterprise.';
-loginSubmitLabel.textContent = creatingAccount ? 'Create account' : 'Enter Enterprise';
+? 'Your profile is saved only in this browser.'
+: 'Enter your details to preview the storefront.';
+loginSubmitLabel.textContent = creatingAccount ? 'Save demo profile' : 'Continue';
 createAccountLink.textContent = creatingAccount
-? 'Already have an account? Sign in'
-: 'New here? Create an account';
-});
-
-passwordToggle.addEventListener('click', () => {
-const isPassword = passwordInput.type === 'password';
-passwordInput.type = isPassword ? 'text' : 'password';
-passwordToggle.textContent = isPassword ? 'Hide' : 'Show';
-passwordToggle.setAttribute('aria-label', `${isPassword ? 'Hide' : 'Show'} password`);
-});
-
-forgotPasswordLink.addEventListener('click', (event) => {
-event.preventDefault();
-showToast('Password recovery is available in the full enterprise portal.');
+? 'Back to demo profile'
+: 'New here? Create a demo profile';
 });
 
 loginButton.addEventListener('click', (event) => {
@@ -1429,12 +1752,12 @@ localStorage.removeItem('te_location');
 accountPanel.hidden = true;
 profileDetails.hidden = true;
 loginButton.classList.remove('signed-in');
-loginButton.innerHTML = '<span>Login</span>';
-loginButton.setAttribute('aria-label', 'Login to Tuhin Enterprise');
+loginButton.innerHTML = '<span>Profile</span>';
+loginButton.setAttribute('aria-label', 'Open local demo profile');
 loginScreen.classList.remove('is-hidden', 'login-complete');
 document.body.classList.add('login-active');
 playWelcomeVoice();
-showToast('You have been signed out.');
+showToast('Your local demo profile was closed.');
 });
 
 accountOrdersButton.addEventListener('click', () => {
@@ -1567,7 +1890,7 @@ if (!prod) return '';
 return `
   <div class="cart-item-row">
     <button class="remove-cart-item" onclick="removeFromWishlist(${prod.id})">✕</button>
-    <img src="${prod.image}" alt="${prod.name}" class="cart-item-img">
+    <div class="cart-item-photo product-photo-frame">${renderProductPhotoMarkup(prod, 'cart-item-img')}</div>
     <div class="cart-item-info">
       <div class="cart-item-title">${prod.name}</div>
       <div class="cart-item-price-row">
@@ -1639,15 +1962,15 @@ const deals = PRODUCTS.filter(p => p.isDealOfDay);
 
 container.innerHTML = deals.map(item => `
     <div class="deal-card" data-product-id="${item.id}" onclick="openQuickView(${item.id})">
-      <div class="deal-img-wrap">
-        <img src="${item.image}" alt="${item.name}" class="deal-img" loading="lazy">
+      <div class="deal-img-wrap product-photo-frame">
+        ${renderProductPhotoMarkup(item, 'deal-img', true)}
       </div>
       <div class="deal-title">${item.name}</div>
       <div class="deal-discount">Up to ${item.discount}% Off</div>
       <div class="deal-tag">${item.dealTag || 'Special Offer'}</div>
     </div>
 `).join('');
-hydrateProductImages(deals, '.deal-card', '.deal-img');
+observeProductPhotos(container);
 }
 
 // ==========================================
@@ -1717,8 +2040,8 @@ return `
     </button>
 
     <!-- Product Image -->
-    <div class="card-img-container" onclick="openQuickView(${item.id})">
-      <img src="${item.image}" alt="${item.name}" class="product-thumb" id="img-${item.id}" loading="lazy">
+    <div class="card-img-container product-photo-frame" onclick="openQuickView(${item.id})">
+      ${renderProductPhotoMarkup(item, 'product-thumb', true, `img-${item.id}`)}
     </div>
 
     <!-- Details -->
@@ -1760,6 +2083,7 @@ return `
 `;
 
 }).join('');
+observeProductPhotos(grid);
 }
 
 // ==========================================
@@ -1815,7 +2139,8 @@ const chip = event.target.closest('.mobile-brand-chip');
 if (!chip) return;
 brandList.querySelectorAll('.mobile-brand-chip').forEach(item => item.classList.remove('active'));
 chip.classList.add('active');
-renderMobileInterface(chip.dataset.brand);
+activeMarketBrand = chip.dataset.brand || 'all';
+renderMobileInterface(activeMarketBrand, activeMarketSearch);
 });
 
 renderMobileInterface('all');
@@ -1823,13 +2148,25 @@ renderMobileInterface('all');
 
 function refreshCategoryBrandList(category) {
 const brandList = document.getElementById('mobileBrandList');
-const brands = [...new Set(PRODUCTS
-.filter(product => product.category === category)
-.map(product => getCategoryBrand(product, category)))];
-brandList.innerHTML = `
-    <button class="mobile-brand-chip active" type="button" data-brand="all">All brands</button>
-    ${brands.map(brand => `<button class="mobile-brand-chip" type="button" data-brand="${brand}">${brand}</button>`).join('')}
-  `;
+if (!brandList) return;
+const catalog = category === 'mobiles'
+  ? [...PRODUCTS.filter(product => product.category === category), ...IPHONE_PRODUCTS]
+  : PRODUCTS.filter(product => product.category === category);
+const brands = [...new Set(catalog
+  .filter(product => category !== 'mobiles' || getCategoryBrand(product, category) !== 'iPhone' || product.iphoneOptions)
+  .map(product => getCategoryBrand(product, category)))].sort((left, right) => left.localeCompare(right));
+
+brandList.replaceChildren();
+const addBrandChip = (brand, label, active = false) => {
+  const chip = document.createElement('button');
+  chip.type = 'button';
+  chip.className = `mobile-brand-chip${active ? ' active' : ''}`;
+  chip.dataset.brand = brand;
+  chip.textContent = label;
+  brandList.append(chip);
+};
+addBrandChip('all', 'All brands', true);
+brands.forEach(brand => addBrandChip(brand, brand));
 }
 
 function openCategoryInterface(category) {
@@ -1840,6 +2177,10 @@ mobileInterface.classList.add('open');
 document.body.classList.add('mobile-interface-active');
 updateCategoryInterfaceCopy(category);
 refreshCategoryBrandList(category);
+activeMarketBrand = 'all';
+activeMarketSearch = '';
+const searchInput = document.getElementById('categoryMarketSearch');
+if (searchInput) searchInput.value = '';
 renderMobileInterface('all');
 window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -1866,6 +2207,17 @@ let activeMarketSearch = '';
 function handleCategoryMarketSearch(query) {
 activeMarketSearch = query.trim().toLowerCase();
 renderMobileInterface(activeMarketBrand, activeMarketSearch);
+}
+
+function openMobileProductDetails(productId, event) {
+if (event?.target.closest('button, a, input, select')) return;
+openQuickView(productId);
+}
+
+function handleMobileProductCardKeydown(event, productId) {
+if (event.target !== event.currentTarget || (event.key !== 'Enter' && event.key !== ' ')) return;
+event.preventDefault();
+openQuickView(productId);
 }
 
 function renderMobileInterface(brand = 'all', searchQuery = '') {
@@ -1902,16 +2254,16 @@ if (options) {
   actionButton = `<button type="button" class="add-cart-btn" onclick="openQuickView(${phone.id})">Choose options</button>`;
 }
 return `
-    <article class="mobile-phone-card" data-phone-id="${phone.id}">
-      <div class="mobile-phone-image" onclick="openQuickView(${phone.id})">
+    <article class="mobile-phone-card" data-phone-id="${phone.id}" tabindex="0" onclick="openMobileProductDetails(${phone.id}, event)" onkeydown="handleMobileProductCardKeydown(event, ${phone.id})">
+      <div class="mobile-phone-image product-photo-frame">
         <span class="mobile-phone-discount">${phone.discount}% OFF</span>
         <span class="mobile-phone-brand-badge">${getCategoryBrand(phone, category)}</span>
-        <img src="${phone.image}" alt="${phone.name}" loading="lazy">
+        ${renderProductPhotoMarkup(phone, '', true)}
       </div>
       <div class="mobile-phone-info">
         <span class="mobile-phone-brand">${getCategoryBrand(phone, category)}</span>
         <h3><span class="mobile-name-highlight">${phone.name}</span></h3>
-        <div class="mobile-phone-rating">${phone.rating} ★ <span>(${phone.reviewsCount})</span></div>
+        <div class="mobile-phone-rating">${phone.rating} ★ <span>(${phone.reviewsCount} ratings)</span></div>
         <div class="mobile-phone-price">
           <strong>₹${phone.price.toLocaleString('en-IN')}</strong>
           <del>₹${phone.originalPrice.toLocaleString('en-IN')}</del>
@@ -1920,45 +2272,15 @@ return `
         <p class="mobile-phone-offer">Free delivery · Tuhin Assured</p>
         <span class="mobile-price-note">Market reference price · offers may vary</span>
         <div class="mobile-phone-actions">
-          <button type="button" class="quick-view-btn" onclick="openQuickView(${phone.id})">Quick View</button>
+          <button type="button" class="quick-view-btn" onclick="openQuickView(${phone.id})">Details &amp; Reviews</button>
           ${actionButton}
         </div>
       </div>
     </article>
 `;
 }).join('');
+observeProductPhotos(grid);
 
-hydrateProductImages(phones, '.mobile-phone-card', 'img');
-}
-
-async function hydrateProductImages(products, cardSelector, imageSelector) {
-await Promise.all(products.map(async (product) => {
-const card = document.querySelector(`${cardSelector}[data-phone-id="${product.id}"]`)
-|| document.querySelector(`${cardSelector}[data-product-id="${product.id}"]`);
-const image = card ? card.querySelector('img') : null;
-if (!image || product.iphoneOptions) return;
-
-const category = product.category === 'mobiles' ? 'mobile phone' : product.category;
-const query = `${product.name.replace(/\([^)]*\)/, '').trim()} ${category}`;
-const endpoint = `https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url&iiurlwidth=500&format=json&origin=*`;
-
-try {
-  const response = await fetch(endpoint);
-  if (!response.ok) return;
-  const result = await response.json();
-  const pages = result.query && result.query.pages ? Object.values(result.query.pages) : [];
-  const imageUrl = pages[0] && pages[0].imageinfo && pages[0].imageinfo[0]
-    ? pages[0].imageinfo[0].thumburl || pages[0].imageinfo[0].url
-    : '';
-  if (imageUrl) {
-    image.src = imageUrl;
-    image.dataset.source = 'Wikimedia Commons';
-  }
-} catch (error) {
-  console.warn(`Product image lookup failed for ${product.name}. Using fallback image.`, error);
-}
-
-}));
 }
 
 function getPhoneBrand(product) {
@@ -2120,7 +2442,7 @@ dropdown.innerHTML = `
 dropdown.innerHTML = `
     ${matches.map(item => `
 <div class="search-suggest-item" onclick="selectSearchItem(${item.id})">
-<img src="${item.image}" alt="${escapeHtml(item.name)}" class="search-suggest-img" loading="lazy" />
+<div class="search-suggest-photo product-photo-frame">${renderProductPhotoMarkup(item, 'search-suggest-img')}</div>
 <div class="search-suggest-info">
 <div class="search-suggest-title">${item.name}</div>
 <div class="search-suggest-meta">
@@ -2138,6 +2460,7 @@ ${item.discount ? `<span style="color:#e0540f;">${item.discount}% off</span>` : 
 }
 
 dropdown.classList.add('show');
+observeProductPhotos(dropdown);
 }
 
 function hideSearchSuggestions() {
@@ -2233,13 +2556,6 @@ return str.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").re
 function addToCart(productId, event, variant = null) {
 const product = findProductById(productId);
 if (!product) return;
-if (Number.isFinite(product.stock)) {
-const inCart = state.cart.filter(item => Number(item.id) === Number(productId)).reduce((sum, item) => sum + item.qty, 0);
-if (inCart >= product.stock) {
-showToast(product.stock > 0 ? 'You have added all available stock.' : 'This item is out of stock. Please check back later.');
-return;
-}
-}
 
 // 1. Locate source image and target cart icon
 const sourceImg = document.getElementById(`img-${productId}`)
@@ -2360,7 +2676,7 @@ originalTotal += lineOriginalPrice * item.qty;
 return `
   <div class="cart-item-row">
     <button class="remove-cart-item" onclick="removeCartItem(${itemKey})" title="Remove">✕</button>
-    <img src="${prod.image}" alt="${prod.name}" class="cart-item-img">
+    <div class="cart-item-photo product-photo-frame">${renderProductPhotoMarkup(prod, 'cart-item-img')}</div>
     <div class="cart-item-info">
       <div class="cart-item-title">${cartTitle}</div>
       ${item.variant ? `<div class="cart-item-variant">${item.variant.ram} RAM · ${item.variant.color} · ${item.variant.storage} ${variantStorageLabel}</div>` : ''}
@@ -2369,9 +2685,10 @@ return `
         <span class="cart-item-original">₹${(lineOriginalPrice * item.qty).toLocaleString('en-IN')}</span>
       </div>
       <div class="cart-qty-controls">
-        <button class="qty-btn" onclick="changeQty(${itemKey}, -1)">-</button>
-        <span class="qty-val">${item.qty}</span>
-        <button class="qty-btn" onclick="changeQty(${itemKey}, 1)">+</button>
+        <span class="qty-label">Quantity:</span>
+        <button class="qty-btn" aria-label="Decrease quantity" onclick="changeQty(${itemKey}, -1)">−</button>
+        <strong class="qty-val" aria-live="polite">${item.qty}</strong>
+        <button class="qty-btn" aria-label="Increase quantity" onclick="changeQty(${itemKey}, 1)">+</button>
       </div>
     </div>
   </div>
@@ -2387,17 +2704,10 @@ function changeQty(productId, delta) {
 const item = state.cart.find(p => (p.cartEntryId || p.id) === productId);
 if (!item) return;
 
-if (delta > 0) {
-const product = findProductById(item.id);
-const inCart = state.cart.filter(entry => Number(entry.id) === Number(item.id)).reduce((sum, entry) => sum + entry.qty, 0);
-if (Number.isFinite(product?.stock) && inCart >= product.stock) {
-showToast('You have added all available stock.');
-return;
-}
-}
 item.qty += delta;
 if (item.qty <= 0) {
-state.cart = state.cart.filter(p => p.id !== productId);
+const itemKey = item.cartEntryId || item.id;
+state.cart = state.cart.filter(cartItem => (cartItem.cartEntryId || cartItem.id) !== itemKey);
 }
 
 saveCart();
@@ -2455,12 +2765,7 @@ openPaymentInterface();
 function openPaymentInterface() {
 const payment = document.getElementById('paymentInterface');
 const items = document.getElementById('paymentItems');
-const cartTotal = state.cart.reduce((sum, item) => {
-const product = findProductById(item.id);
-if (!product) return sum;
-const itemPrice = item.variant ? item.variant.price : product.price;
-return sum + itemPrice * item.qty;
-}, 0);
+const cartTotal = getCheckoutTotal();
 const total = `₹${cartTotal.toLocaleString('en-IN')}`;
 items.innerHTML = state.cart.map(item => {
 const product = findProductById(item.id);
@@ -2471,9 +2776,94 @@ return `<div class="payment-item"><span>${itemName} <b>×${item.qty}</b></span><
 }).join('');
 document.getElementById('paymentTotal').innerText = total;
 document.getElementById('paymentButtonTotal').innerText = total;
+document.getElementById('providerDemoAmount').innerText = total;
+document.getElementById('providerDemo').dataset.method = '';
+document.getElementById('providerDemoResult').textContent = '';
+document.getElementById('providerDemoButton').disabled = false;
+updateDemoPaymentMethod();
+updateDemoEmiEstimate();
 payment.classList.add('open');
 toggleCartDrawer(false);
 document.body.classList.add('payment-active');
+}
+
+function getCheckoutTotal() {
+return state.cart.reduce((sum, item) => {
+const product = findProductById(Number(item.id));
+if (!product) return sum;
+return sum + (item.variant ? item.variant.price : product.price) * Number(item.qty);
+}, 0);
+}
+
+function updateDemoPaymentMethod() {
+const selectedMethod = document.querySelector('input[name="demoPaymentMethod"]:checked')?.value || 'gpay';
+document.querySelectorAll('.payment-method').forEach(method => {
+method.classList.toggle('active', method.querySelector('input')?.value === selectedMethod);
+});
+
+const emiOptions = document.getElementById('emiOptions');
+const providerDemo = document.getElementById('providerDemo');
+const paymentModeHint = document.getElementById('paymentModeHint');
+emiOptions.hidden = selectedMethod !== 'emi';
+providerDemo.hidden = selectedMethod === 'emi';
+const hints = {
+gpay: 'Google Pay selected. The real UPI app will not open in this demo.',
+phonepe: 'PhonePe selected. The real UPI app will not open in this demo.',
+paypal: 'PayPal selected. This demo will not redirect to PayPal or request login details.',
+emi: 'Choose a bank and tenure to preview an example EMI. No bank is contacted.'
+};
+paymentModeHint.textContent = hints[selectedMethod] || hints.gpay;
+
+const providerDetails = {
+gpay: {
+  name: 'Google Pay',
+  description: 'A real checkout would continue in Google Pay. This preview does not open the app.'
+},
+phonepe: {
+  name: 'PhonePe',
+  description: 'A real checkout would continue in PhonePe. This preview does not open the app.'
+},
+paypal: {
+  name: 'PayPal',
+  description: 'A real checkout would redirect to PayPal. This preview does not request login details.'
+}
+};
+const provider = providerDetails[selectedMethod] || providerDetails.gpay;
+const providerDemoButton = document.getElementById('providerDemoButton');
+const providerDemoResult = document.getElementById('providerDemoResult');
+if (providerDemo.dataset.method !== selectedMethod) {
+providerDemo.dataset.method = selectedMethod;
+providerDemoResult.textContent = '';
+providerDemoButton.textContent = `Preview ${provider.name} step`;
+providerDemoButton.disabled = false;
+}
+document.getElementById('providerDemoDescription').textContent = provider.description;
+}
+
+function simulatePaymentProviderStep() {
+const selectedMethod = document.querySelector('input[name="demoPaymentMethod"]:checked')?.value || 'gpay';
+const providerNames = { gpay: 'Google Pay', phonepe: 'PhonePe', paypal: 'PayPal' };
+const providerName = providerNames[selectedMethod];
+if (!providerName) return;
+
+document.getElementById('providerDemoResult').textContent =
+`${providerName} demo step previewed. No payment request was sent and no payment was made.`;
+const button = document.getElementById('providerDemoButton');
+button.textContent = 'Demo preview complete';
+button.disabled = true;
+}
+
+function updateDemoEmiEstimate() {
+const output = document.getElementById('emiMonthlyEstimate');
+const totalOutput = document.getElementById('emiTotalEstimate');
+const tenure = Number(document.getElementById('emiTenure')?.value);
+const monthlyRate = 0.15 / 12;
+const principal = getCheckoutTotal();
+const monthlyAmount = tenure > 0 && principal > 0
+? principal * monthlyRate * (1 + monthlyRate) ** tenure / ((1 + monthlyRate) ** tenure - 1)
+: 0;
+if (output) output.textContent = `₹${Math.round(monthlyAmount).toLocaleString('en-IN')} / month`;
+if (totalOutput) totalOutput.textContent = `₹${Math.round(monthlyAmount * tenure).toLocaleString('en-IN')}`;
 }
 
 function closePaymentInterface() {
@@ -2571,11 +2961,14 @@ const variantControls = variantOptions ? `
     <p class="iphone-ram-note">${ramNote}</p>
   </section>
 ` : '';
+const mobilePriceSegments = product.category === 'mobiles' && variantOptions
+  ? renderMobileVariantPriceList(product)
+  : '';
 
 details.innerHTML = `
 <div class="modal-body-grid">
 <div class="modal-gallery">
-<img src="${product.image}" alt="${product.name}" class="modal-main-img">
+<div class="modal-photo product-photo-frame">${renderProductPhotoMarkup(product, 'modal-main-img', true)}</div>
 </div>
 <div class="modal-details">
 <h2 class="modal-title">${product.name}</h2>
@@ -2592,10 +2985,22 @@ ${product.assured ? '<span class="assured-badge">✔ Assured</span>' : ''}
     </div>
 
     ${variantControls}
+    ${mobilePriceSegments}
     <h4 class="modal-highlights-title">Highlights & Specifications:</h4>
     <ul class="modal-specs-list">
       ${product.specs.map(s => `<li>${s}</li>`).join('')}
     </ul>
+
+    ${product.category === 'mobiles' ? `
+      <section class="mobile-review-summary" aria-label="Ratings and reviews">
+        <div>
+          <h4>Ratings &amp; reviews</h4>
+          <p>Customer rating summary for this phone</p>
+        </div>
+        <strong>${product.rating} ★</strong>
+        <span>${product.reviewsCount} ratings</span>
+      </section>
+    ` : ''}
 
     <div style="margin-top: auto; display: flex; gap: 12px;">
       <button class="add-cart-btn" style="padding: 12px; font-size: 14px;" onclick="${variantOptions
@@ -2609,7 +3014,62 @@ ${product.assured ? '<span class="assured-badge">✔ Assured</span>' : ''}
 
 `;
 
+observeProductPhotos(details);
 modal.classList.add('open');
+}
+
+function calculateProductVariantPrice(product, storage, ram) {
+const options = product.iphoneOptions || product.mobileOptions || product.laptopOptions;
+if (!options) return product.price;
+const storageIndex = options.storage.indexOf(storage);
+const selectableOptions = product.mobileOptions || product.laptopOptions;
+const defaultStorage = selectableOptions?.defaultStorage || options.storage[0];
+const defaultStorageIndex = options.storage.indexOf(defaultStorage);
+const storageStep = Math.max(2500, Math.round(product.price * 0.1 / 100) * 100);
+let price = product.price + (storageIndex - defaultStorageIndex) * storageStep;
+if (selectableOptions && ram) {
+  const ramIndex = options.ram.indexOf(ram);
+  const defaultRamIndex = options.ram.indexOf(selectableOptions.defaultRam);
+  const ramStep = Math.max(1500, Math.round(product.price * 0.045 / 100) * 100);
+  price += (ramIndex - defaultRamIndex) * ramStep;
+}
+return Math.max(999, price);
+}
+
+function renderMobileVariantPriceList(product) {
+const options = product.iphoneOptions || product.mobileOptions;
+if (!options) return '';
+const ramChoices = product.iphoneOptions ? [options.ram] : options.ram;
+const selectableOptions = product.mobileOptions;
+const defaultStorage = selectableOptions?.defaultStorage || options.storage[0];
+const defaultRam = selectableOptions?.defaultRam || ramChoices[0];
+const variants = [];
+options.storage.forEach((storage, storageIndex) => {
+  ramChoices.forEach((ram, ramIndex) => {
+    const price = calculateProductVariantPrice(product, storage, ram);
+    const selected = storage === defaultStorage && ram === defaultRam;
+    variants.push(`<button type="button" class="mobile-price-segment${selected ? ' selected' : ''}" data-product-id="${product.id}" data-storage-index="${storageIndex}" data-ram-index="${ramIndex}" onclick="selectMobilePriceSegment(${product.id}, ${storageIndex}, ${ramIndex})">
+      <span>${ram} RAM · ${storage}</span>
+      <strong>₹${price.toLocaleString('en-IN')}</strong>
+    </button>`);
+  });
+});
+return `<section class="mobile-price-list" aria-label="Phone configuration prices">
+  <h4>RAM &amp; storage price list</h4>
+  <p>Tap a configuration to select it. Colour is selected separately.</p>
+  <div class="mobile-price-segments">${variants.join('')}</div>
+</section>`;
+}
+
+function selectMobilePriceSegment(productId, storageIndex, ramIndex) {
+const product = findProductById(productId);
+const options = product && (product.iphoneOptions || product.mobileOptions);
+if (!options) return;
+const storageSelect = document.getElementById(`mobileStorage-${productId}`);
+const ramSelect = document.getElementById(`mobileRam-${productId}`);
+if (storageSelect) storageSelect.value = options.storage[storageIndex];
+if (ramSelect && options.ram[ramIndex]) ramSelect.value = options.ram[ramIndex];
+updateProductVariantPrice(productId);
 }
 
 function getSelectedProductVariant(product) {
@@ -2619,21 +3079,10 @@ const ramSelect = document.getElementById(`mobileRam-${product.id}`);
 const storageSelect = document.getElementById(`mobileStorage-${product.id}`);
 if (!options || !colorSelect || !storageSelect) return null;
 
-const storageIndex = options.storage.indexOf(storageSelect.value);
 const selectableOptions = product.mobileOptions || product.laptopOptions;
-const defaultStorage = selectableOptions?.defaultStorage || options.storage[0];
-const defaultStorageIndex = options.storage.indexOf(defaultStorage);
-const storageStep = Math.max(2500, Math.round(product.price * 0.1 / 100) * 100);
-let price = product.price + (storageIndex - defaultStorageIndex) * storageStep;
 let ram = options.ram;
-if (selectableOptions && ramSelect) {
- const ramIndex = options.ram.indexOf(ramSelect.value);
- const defaultRamIndex = options.ram.indexOf(selectableOptions.defaultRam);
- const ramStep = Math.max(1500, Math.round(product.price * 0.045 / 100) * 100);
- price += (ramIndex - defaultRamIndex) * ramStep;
- ram = ramSelect.value;
-}
-price = Math.max(999, price);
+if (selectableOptions && ramSelect) ram = ramSelect.value;
+const price = calculateProductVariantPrice(product, storageSelect.value, selectableOptions ? ram : undefined);
 const originalPrice = Math.ceil(price * product.originalPrice / product.price / 100) * 100;
 return {
  color: colorSelect.value,
@@ -2653,6 +3102,12 @@ document.getElementById('iphoneVariantPrice').textContent = `₹${variant.price.
 document.getElementById('iphoneVariantOriginalPrice').textContent = `₹${variant.originalPrice.toLocaleString('en-IN')}`;
 const discount = Math.round((1 - variant.price / variant.originalPrice) * 100);
 document.getElementById('iphoneVariantDiscount').textContent = `${discount}% off`;
+const storageIndex = (product.iphoneOptions || product.mobileOptions || product.laptopOptions).storage.indexOf(variant.storage);
+const ramOptions = product.mobileOptions?.ram || [];
+const ramIndex = ramOptions.length ? ramOptions.indexOf(variant.ram) : 0;
+document.querySelectorAll(`.mobile-price-segment[data-product-id="${productId}"]`).forEach(segment => {
+  segment.classList.toggle('selected', Number(segment.dataset.storageIndex) === storageIndex && Number(segment.dataset.ramIndex) === ramIndex);
+});
 }
 
 function addSelectedProductToCart(productId, event) {
@@ -2724,211 +3179,65 @@ setTimeout(() => toast.remove(), 400);
 }, 2600);
 }
 
-// The checkout sends only product IDs and quantities. Prices and stock are
-// recalculated by the backend before an order is accepted.
-async function completePayment() {
-const method = document.querySelector('input[name="paymentMethod"]:checked')?.value || 'cod';
-const button = document.querySelector('.pay-securely-btn');
-const previousMarkup = button.innerHTML;
-button.disabled = true;
-button.setAttribute('aria-busy', 'true');
-try {
-if (paymentConfirmationPending && activePaymentOrder) {
-const phone = document.getElementById('checkoutPhone').value.trim();
-const response = await fetch(`/api/orders/${encodeURIComponent(activePaymentOrder.order.orderNumber)}?phone=${encodeURIComponent(phone)}`);
-const result = await response.json().catch(() => ({}));
-if (!response.ok) throw new Error(result.error || 'Could not check this order status.');
-if (result.order?.paymentStatus === 'paid') {
-finishBackendOrder(result.order);
-return;
-}
-if (result.order?.paymentStatus === 'failed') {
-paymentConfirmationPending = false;
-throw new Error('The last payment attempt failed. Reopen the same online checkout to retry; your order is still reserved.');
-}
-throw new Error('Payment confirmation is still pending. Do not pay again; check this order again shortly.');
-}
+// Frontend-only checkout demo. Nothing is sent to a store or payment provider.
+function completePayment() {
+  const requiredFields = ['checkoutName', 'checkoutPhone', 'checkoutAddress', 'checkoutCity', 'checkoutPin'];
+  const missingField = requiredFields.find(id => !document.getElementById(id).value.trim());
+  if (missingField) {
+    document.getElementById(missingField).focus();
+    showToast('Please complete your delivery details.');
+    return;
+  }
 
-const requiredFields = ['checkoutName', 'checkoutPhone', 'checkoutAddress', 'checkoutCity', 'checkoutPin'];
-const missingField = requiredFields.find(id => !document.getElementById(id).value.trim());
-if (missingField) {
-document.getElementById(missingField).focus();
-throw new Error('Please complete your delivery details.');
-}
+  const items = state.cart.map(item => {
+    const product = findProductById(Number(item.id));
+    if (!product) return null;
+    const variantLabel = item.variant
+      ? ` (${item.variant.color}, ${item.variant.storage}${item.variant.ram ? `, ${item.variant.ram}` : ''})`
+      : '';
+    return { name: product.name + variantLabel, qty: Number(item.qty) };
+  }).filter(Boolean);
+  if (!items.length) {
+    showToast('There are no valid products in your cart.');
+    return;
+  }
 
-if (activePaymentOrder) {
-if (method !== 'razorpay') throw new Error('An online payment is pending. Reopen that checkout before placing another order.');
-await startRazorpayCheckout(activePaymentOrder);
-return;
-}
-if (method === 'razorpay') {
-if (!backendConfig.available || !backendConfig.razorpayEnabled) {
-throw new Error('Online payments are not configured. Add Razorpay test keys to .env and restart the backend.');
-}
-await loadRazorpayCheckout();
-}
+  const total = getCheckoutTotal();
+  const paymentMethod = document.querySelector('input[name="demoPaymentMethod"]:checked')?.value || 'gpay';
+  const paymentDemo = { method: paymentMethod };
+  if (paymentMethod === 'emi') {
+    paymentDemo.bank = document.getElementById('emiBank').value;
+    paymentDemo.tenureMonths = Number(document.getElementById('emiTenure').value);
+    paymentDemo.estimatedMonthly = document.getElementById('emiMonthlyEstimate').textContent;
+  }
+  const order = {
+    id: `DEMO-${Date.now()}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`,
+    date: new Date().toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }),
+    items,
+    total,
+    paymentDemo,
+    status: 'Demo only'
+  };
+  const identity = localStorage.getItem('te_identity') || 'Customer';
+  const ordersKey = 'te_orders_' + identity;
+  let savedOrders = [];
+  try {
+    savedOrders = JSON.parse(localStorage.getItem(ordersKey) || '[]');
+    if (!Array.isArray(savedOrders)) savedOrders = [];
+    savedOrders.unshift(order);
+    localStorage.setItem(ordersKey, JSON.stringify(savedOrders));
+  } catch {
+    showToast('The demo order could not be saved in this browser.');
+    return;
+  }
 
-const response = await fetch('/api/orders', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({
-customer: {
-name: document.getElementById('checkoutName').value.trim(),
-phone: document.getElementById('checkoutPhone').value.trim(),
-address: document.getElementById('checkoutAddress').value.trim(),
-city: document.getElementById('checkoutCity').value.trim(),
-postalCode: document.getElementById('checkoutPin').value.trim()
-},
-paymentMethod: method === 'cod' ? 'cod' : 'razorpay',
-items: state.cart.map(item => ({
-productId: Number(item.id),
-quantity: Number(item.qty),
-variant: item.variant ? {
-color: item.variant.color,
-storage: item.variant.storage,
-ram: item.variant.ram
-} : null
-}))
-})
-});
-const result = await response.json().catch(() => ({}));
-if (!response.ok) throw new Error(result.error || 'Could not place this order.');
-if (method === 'cod') {
-finishBackendOrder(result.order);
-return;
-}
-activePaymentOrder = result;
-await startRazorpayCheckout(result);
-} catch (error) {
-showToast(error.message || 'Backend se connect nahi ho paya. Please try again.');
-} finally {
-if (!paymentConfirmationPending) button.innerHTML = previousMarkup;
-button.disabled = false;
-button.removeAttribute('aria-busy');
-}
-}
-
-function loadRazorpayCheckout() {
-if (window.Razorpay) return Promise.resolve();
-if (razorpayScriptPromise) return razorpayScriptPromise;
-razorpayScriptPromise = new Promise((resolve, reject) => {
-const script = document.createElement('script');
-script.src = 'https://checkout.razorpay.com/v1/checkout.js';
-script.onload = () => {
-if (window.Razorpay) resolve();
-else {
-razorpayScriptPromise = null;
-reject(new Error('Razorpay checkout did not initialize correctly. Please try again.'));
-}
-};
-script.onerror = () => {
-razorpayScriptPromise = null;
-reject(new Error('Could not load Razorpay checkout. Check your internet connection and try again.'));
-};
-document.head.appendChild(script);
-});
-return razorpayScriptPromise;
-}
-
-function finishBackendOrder(order) {
-if (!order) {
-showToast('Order response was missing. Please check your order status.');
-return;
-}
-activePaymentOrder = null;
-paymentConfirmationPending = false;
-const identity = localStorage.getItem('te_identity') || 'Customer';
-const ordersKey = 'te_orders_' + identity;
-const savedOrders = JSON.parse(localStorage.getItem(ordersKey) || '[]');
-const orderDate = order.date ? new Date(order.date.replace(' ', 'T') + 'Z') : new Date();
-savedOrders.unshift({
-id: order.orderNumber,
-date: orderDate.toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short' }),
-items: order.items.map(item => ({ name: item.name, qty: item.qty })),
-total: order.total,
-status: order.fulfillmentStatus
-});
-localStorage.setItem(ordersKey, JSON.stringify(savedOrders));
-const message = document.querySelector('.farewell-message');
-if (message) message.textContent = 'Order ' + order.orderNumber + ' has been confirmed. Thank you for shopping with us.';
-closePaymentInterface();
-state.cart = [];
-saveCart();
-updateCartBadge();
-renderCartItems();
-showFarewellInterface();
-}
-
-async function startRazorpayCheckout(result) {
-if (!backendConfig.razorpayEnabled || !backendConfig.keyId || !result.razorpayOrder) {
-throw new Error('Secure online payment is not configured. Choose Cash on Delivery.');
-}
-await loadRazorpayCheckout();
-const checkout = new window.Razorpay({
-key: backendConfig.keyId,
-amount: result.razorpayOrder.amount,
-currency: result.razorpayOrder.currency,
-name: 'Tuhin Enterprise',
-description: 'Order ' + result.order.orderNumber,
-order_id: result.razorpayOrder.id,
-prefill: {
-name: document.getElementById('checkoutName').value.trim(),
-contact: document.getElementById('checkoutPhone').value.trim()
-},
-theme: { color: '#2874f0' },
-handler: async payment => {
-try {
-const response = await fetch('/api/payments/verify', {
-method: 'POST',
-headers: { 'Content-Type': 'application/json' },
-body: JSON.stringify({
-orderNumber: result.order.orderNumber,
-razorpay_order_id: payment.razorpay_order_id,
-razorpay_payment_id: payment.razorpay_payment_id,
-razorpay_signature: payment.razorpay_signature
-})
-});
-const verified = await response.json().catch(() => ({}));
-if (!response.ok) throw new Error(verified.error || 'Payment confirmation is still pending.');
-finishBackendOrder(verified.order);
-} catch (error) {
-paymentConfirmationPending = true;
-showToast(error.message || 'Payment confirmation is pending. Check the order status shortly.');
-const button = document.querySelector('.pay-securely-btn');
-const label = button.querySelector('.pay-action-label');
-if (label) label.textContent = 'Check payment status';
-button.disabled = false;
-button.removeAttribute('aria-busy');
-}
-},
-modal: {
-ondismiss: () => {
-const button = document.querySelector('.pay-securely-btn');
-button.disabled = false;
-button.removeAttribute('aria-busy');
-showToast('Secure checkout closed. Pending orders can be cancelled from the admin dashboard.');
-}
-}
-});
-checkout.on('payment.failed', () => {
-showToast('This payment attempt failed. Retry securely from this checkout; your order remains reserved.');
-});
-checkout.open();
-}
-
-function initPaymentMethods() {
-const methods = document.querySelectorAll('.payment-method');
-const syncSelection = () => {
-methods.forEach(method => {
-const input = method.querySelector('input[name="paymentMethod"]');
-method.classList.toggle('active', Boolean(input?.checked));
-});
-const selected = document.querySelector('input[name="paymentMethod"]:checked')?.value;
-const actionLabel = document.querySelector('.pay-action-label');
-if (actionLabel) actionLabel.textContent = selected === 'cod' ? 'Place COD order' : 'Continue to secure payment';
-};
-methods.forEach(method => {
-method.querySelector('input[name="paymentMethod"]')?.addEventListener('change', syncSelection);
-});
-syncSelection();
+  const message = document.querySelector('.farewell-message');
+  if (message) message.textContent = `Demo order ${order.id} was saved in this browser. It was not sent to a store.`;
+  closePaymentInterface();
+  state.cart = [];
+  saveCart();
+  updateCartBadge();
+  renderCartItems();
+  showFarewellInterface();
+  showToast('Demo order saved here only; no payment or delivery was processed.');
 }
